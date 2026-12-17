@@ -1,5 +1,1889 @@
 [
   {
+    "id": "47bd61bce00ceb96",
+    "code": "202612183958327435",
+    "title": "伊朗外长：不会向敌人的经济压力屈服",
+    "summary": "【伊朗外长：不会向敌人的经济压力屈服】当地时间17日，伊朗外长阿拉格齐表示，伊朗绝不会向敌人的经济压力屈服。他指出，美国曾试图关闭伊朗的陆路边界，但未能得逞。伊朗正密切关注周边国家的情况，以防范经济压力。",
+    "content": "【伊朗外长：不会向敌人的经济压力屈服】当地时间17日，伊朗外长阿拉格齐表示，伊朗绝不会向敌人的经济压力屈服。他指出，美国曾试图关闭伊朗的陆路边界，但未能得逞。伊朗正密切关注周边国家的情况，以防范经济压力。",
+    "full_content": "【伊朗外长：不会向敌人的经济压力屈服】当地时间17日，伊朗外长阿拉格齐表示，伊朗绝不会向敌人的经济压力屈服。他指出，美国曾试图关闭伊朗的陆路边界，但未能得逞。伊朗正密切关注周边国家的情况，以防范经济压力。",
+    "sort_time": "1797538819027435",
+    "showTime": "2026-12-18 04:20:19",
+    "time": "2026-12-18 04:20:19",
+    "publish_time": "2026-12-18 04:20:19",
+    "raw_data": {
+      "code": "202612183958327435",
+      "image": [],
+      "pinglun_Num": 1,
+      "realSort": "1797538819027435",
+      "share": 0,
+      "showTime": "2026-12-18 04:20:19",
+      "stockList": [],
+      "summary": "【伊朗外长：不会向敌人的经济压力屈服】当地时间17日，伊朗外长阿拉格齐表示，伊朗绝不会向敌人的经济压力屈服。他指出，美国曾试图关闭伊朗的陆路边界，但未能得逞。伊朗正密切关注周边国家的情况，以防范经济压力。",
+      "title": "伊朗外长：不会向敌人的经济压力屈服",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958327435.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 1,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "4daf149f35abd6f5",
+    "code": "202612183958325059",
+    "title": "费城半导体指数日内涨幅扩大至8%",
+    "summary": "【费城半导体指数日内涨幅扩大至8%】费城半导体指数日内涨幅扩大至8%。英伟达股价上涨12.11%，博通股价上涨7.35%，超威半导体股价上涨10.78%，阿斯麦股价上涨4.75%，英特尔股价上涨8.17%。",
+    "content": "【费城半导体指数日内涨幅扩大至8%】费城半导体指数日内涨幅扩大至8%。英伟达股价上涨12.11%，博通股价上涨7.35%，超威半导体股价上涨10.78%，阿斯麦股价上涨4.75%，英特尔股价上涨8.17%。",
+    "full_content": "【费城半导体指数日内涨幅扩大至8%】费城半导体指数日内涨幅扩大至8%。英伟达股价上涨12.11%，博通股价上涨7.35%，超威半导体股价上涨10.78%，阿斯麦股价上涨4.75%，英特尔股价上涨8.17%。",
+    "sort_time": "1797538324025059",
+    "showTime": "2026-12-18 04:12:04",
+    "time": "2026-12-18 04:12:04",
+    "publish_time": "2026-12-18 04:12:04",
+    "raw_data": {
+      "code": "202612183958325059",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797538324025059",
+      "share": 0,
+      "showTime": "2026-12-18 04:12:04",
+      "stockList": [
+        "105.NVDA",
+        "90.BK1036"
+      ],
+      "summary": "【费城半导体指数日内涨幅扩大至8%】费城半导体指数日内涨幅扩大至8%。英伟达股价上涨12.11%，博通股价上涨7.35%，超威半导体股价上涨10.78%，阿斯麦股价上涨4.75%，英特尔股价上涨8.17%。",
+      "title": "费城半导体指数日内涨幅扩大至8%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958325059.html",
+    "category": "科技",
+    "importance": 6,
+    "sentiment": "bullish",
+    "related_stocks": [
+      "105.NVDA",
+      "90.BK1036"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [
+        {
+          "id": "I010101",
+          "name": "半导体",
+          "level1": "制造业",
+          "level2": "计算机、通信和其他电子设备制造业",
+          "matched_keyword": "半导体"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "C002",
+          "name": "芯片",
+          "matched_keyword": "半导体"
+        }
+      ],
+      "industry_ids": [
+        "I010101"
+      ],
+      "concept_ids": [
+        "C002"
+      ]
+    }
+  },
+  {
+    "id": "8f788ac5cb53aae9",
+    "code": "202612183958324477",
+    "title": "当被问及是否会赦免卢特尼克时 特朗普回答说：“我觉得我没必要”",
+    "summary": "当被问及是否会赦免卢特尼克时，特朗普回答说：“我觉得我没必要”。",
+    "content": "当被问及是否会赦免卢特尼克时，特朗普回答说：“我觉得我没必要”。",
+    "full_content": "当被问及是否会赦免卢特尼克时，特朗普回答说：“我觉得我没必要”。",
+    "sort_time": "1797538201024477",
+    "showTime": "2026-12-18 04:10:01",
+    "time": "2026-12-18 04:10:01",
+    "publish_time": "2026-12-18 04:10:01",
+    "raw_data": {
+      "code": "202612183958324477",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797538201024477",
+      "share": 0,
+      "showTime": "2026-12-18 04:10:01",
+      "stockList": [],
+      "summary": "当被问及是否会赦免卢特尼克时，特朗普回答说：“我觉得我没必要”。",
+      "title": "当被问及是否会赦免卢特尼克时 特朗普回答说：“我觉得我没必要”",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958324477.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "92bd780bc49c1693",
+    "code": "202612183958324327",
+    "title": "据报道 美国国防公司安杜里尔公司预计在即将进行的融资中估值将超过1050亿美元",
+    "summary": "据报道，美国国防公司安杜里尔公司预计在即将进行的融资中估值将超过1050亿美元。",
+    "content": "据报道，美国国防公司安杜里尔公司预计在即将进行的融资中估值将超过1050亿美元。",
+    "full_content": "据报道，美国国防公司安杜里尔公司预计在即将进行的融资中估值将超过1050亿美元。",
+    "sort_time": "1797538116024327",
+    "showTime": "2026-12-18 04:08:36",
+    "time": "2026-12-18 04:08:36",
+    "publish_time": "2026-12-18 04:08:36",
+    "raw_data": {
+      "code": "202612183958324327",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797538116024327",
+      "share": 0,
+      "showTime": "2026-12-18 04:08:36",
+      "stockList": [],
+      "summary": "据报道，美国国防公司安杜里尔公司预计在即将进行的融资中估值将超过1050亿美元。",
+      "title": "据报道 美国国防公司安杜里尔公司预计在即将进行的融资中估值将超过1050亿美元",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958324327.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C201",
+          "name": "军工",
+          "matched_keyword": "国防"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C201"
+      ]
+    }
+  },
+  {
+    "id": "ff2940c1bb97e2c7",
+    "code": "202612183958324278",
+    "title": "特朗普重申美联储应降低利率",
+    "summary": "【特朗普重申美联储应降低利率】美国总统特朗普表示，美国应该拥有最低的利率；如果美联储开始降息，美国将迅速开始偿还债务。并表示，对美联储非常失望，对美联储主席沃什担任美联储主席的表现迄今感到失望；美联储高度政治化。",
+    "content": "【特朗普重申美联储应降低利率】美国总统特朗普表示，美国应该拥有最低的利率；如果美联储开始降息，美国将迅速开始偿还债务。并表示，对美联储非常失望，对美联储主席沃什担任美联储主席的表现迄今感到失望；美联储高度政治化。",
+    "full_content": "【特朗普重申美联储应降低利率】美国总统特朗普表示，美国应该拥有最低的利率；如果美联储开始降息，美国将迅速开始偿还债务。并表示，对美联储非常失望，对美联储主席沃什担任美联储主席的表现迄今感到失望；美联储高度政治化。",
+    "sort_time": "1797537944024278",
+    "showTime": "2026-12-18 04:05:44",
+    "time": "2026-12-18 04:05:44",
+    "publish_time": "2026-12-18 04:05:44",
+    "raw_data": {
+      "code": "202612183958324278",
+      "image": [],
+      "pinglun_Num": 2,
+      "realSort": "1797537944024278",
+      "share": 0,
+      "showTime": "2026-12-18 04:05:44",
+      "stockList": [],
+      "summary": "【特朗普重申美联储应降低利率】美国总统特朗普表示，美国应该拥有最低的利率；如果美联储开始降息，美国将迅速开始偿还债务。并表示，对美联储非常失望，对美联储主席沃什担任美联储主席的表现迄今感到失望；美联储高度政治化。",
+      "title": "特朗普重申美联储应降低利率",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958324278.html",
+    "category": "宏观",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 2,
+    "share_count": 0,
+    "tags": {
+      "industries": [
+        {
+          "id": "I020101",
+          "name": "银行",
+          "level1": "金融业",
+          "level2": "货币金融服务",
+          "matched_keyword": "降息"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "C402",
+          "name": "银行",
+          "matched_keyword": "降息"
+        }
+      ],
+      "industry_ids": [
+        "I020101"
+      ],
+      "concept_ids": [
+        "C402"
+      ]
+    }
+  },
+  {
+    "id": "991f4165f4a41df9",
+    "code": "202612183958324129",
+    "title": "马斯克表示 SpaceX股票将在圣诞节前几天进行分配",
+    "summary": "马斯克表示，SpaceX股票将在圣诞节前几天进行分配。",
+    "content": "马斯克表示，SpaceX股票将在圣诞节前几天进行分配。",
+    "full_content": "马斯克表示，SpaceX股票将在圣诞节前几天进行分配。",
+    "sort_time": "1797537885024129",
+    "showTime": "2026-12-18 04:04:45",
+    "time": "2026-12-18 04:04:45",
+    "publish_time": "2026-12-18 04:04:45",
+    "raw_data": {
+      "code": "202612183958324129",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797537885024129",
+      "share": 0,
+      "showTime": "2026-12-18 04:04:45",
+      "stockList": [
+        "105.SPCX"
+      ],
+      "summary": "马斯克表示，SpaceX股票将在圣诞节前几天进行分配。",
+      "title": "马斯克表示 SpaceX股票将在圣诞节前几天进行分配",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958324129.html",
+    "category": "其他",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "105.SPCX"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "08f3806483008601",
+    "code": "202612183958323275",
+    "title": "卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”",
+    "summary": "【卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”】白俄罗斯总统卢卡申科17日说，西方企图在俄罗斯加里宁格勒地区开辟“第二战线”，反过来指责白俄罗斯和俄罗斯准备对其发起进攻。",
+    "content": "【卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”】白俄罗斯总统卢卡申科17日说，西方企图在俄罗斯加里宁格勒地区开辟“第二战线”，反过来指责白俄罗斯和俄罗斯准备对其发起进攻。",
+    "full_content": "【卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”】白俄罗斯总统卢卡申科17日说，西方企图在俄罗斯加里宁格勒地区开辟“第二战线”，反过来指责白俄罗斯和俄罗斯准备对其发起进攻。",
+    "sort_time": "1797537579023275",
+    "showTime": "2026-12-18 03:59:39",
+    "time": "2026-12-18 03:59:39",
+    "publish_time": "2026-12-18 03:59:39",
+    "raw_data": {
+      "code": "202612183958323275",
+      "image": [],
+      "pinglun_Num": 1,
+      "realSort": "1797537579023275",
+      "share": 0,
+      "showTime": "2026-12-18 03:59:39",
+      "stockList": [],
+      "summary": "【卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”】白俄罗斯总统卢卡申科17日说，西方企图在俄罗斯加里宁格勒地区开辟“第二战线”，反过来指责白俄罗斯和俄罗斯准备对其发起进攻。",
+      "title": "卢卡申科：西方企图在俄加里宁格勒地区开辟“第二战线”",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958323275.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 1,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "52dc37513ba7dd1e",
+    "code": "202612183958322545",
+    "title": "Claude表示 基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务",
+    "summary": "Claude表示，基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务。",
+    "content": "Claude表示，基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务。",
+    "full_content": "Claude表示，基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务。",
+    "sort_time": "1797536363022545",
+    "showTime": "2026-12-18 03:39:23",
+    "time": "2026-12-18 03:39:23",
+    "publish_time": "2026-12-18 03:39:23",
+    "raw_data": {
+      "code": "202612183958322545",
+      "image": [],
+      "pinglun_Num": 2,
+      "realSort": "1797536363022545",
+      "share": 0,
+      "showTime": "2026-12-18 03:39:23",
+      "stockList": [
+        "105.ANT"
+      ],
+      "summary": "Claude表示，基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务。",
+      "title": "Claude表示 基于Claude开发产品的公司现可为符合条件的客户提供零数据留存服务",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958322545.html",
+    "category": "其他",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "105.ANT"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 2,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "0e3ce9d24a63a3bb",
+    "code": "202612183958321768",
+    "title": "Meta计划于2027年上半年推出其Muse助手的企业版",
+    "summary": "【Meta计划于2027年上半年推出其Muse助手的企业版】据报道，Meta计划于2027年上半年推出其Muse助手的企业版。同时，公司将拓展WhatsApp商业功能，允许第三方企业AI代理接入平台，让用户通过AI预约、购物及安排服务，并增加支付服务。AI模型研发方面，Meta计划训练出能够媲美行业领先企业的模型，同时扩大Muse付费订阅和AI购物业务，增加数据中心算力投入。此外，公司还将扩充AI智能穿戴设备产品线，并推动旗下社交平台Threads在实时新闻和话题讨论领域超越X。Meta希望通过上述布局扩大广告以外的收入来源，以支撑持续增长的AI基础设施开支。",
+    "content": "【Meta计划于2027年上半年推出其Muse助手的企业版】据报道，Meta计划于2027年上半年推出其Muse助手的企业版。同时，公司将拓展WhatsApp商业功能，允许第三方企业AI代理接入平台，让用户通过AI预约、购物及安排服务，并增加支付服务。AI模型研发方面，Meta计划训练出能够媲美行业领先企业的模型，同时扩大Muse付费订阅和AI购物业务，增加数据中心算力投入。此外，公司还将扩充AI智能穿戴设备产品线，并推动旗下社交平台Threads在实时新闻和话题讨论领域超越X。Meta希望通过上述布局扩大广告以外的收入来源，以支撑持续增长的AI基础设施开支。",
+    "full_content": "【Meta计划于2027年上半年推出其Muse助手的企业版】据报道，Meta计划于2027年上半年推出其Muse助手的企业版。同时，公司将拓展WhatsApp商业功能，允许第三方企业AI代理接入平台，让用户通过AI预约、购物及安排服务，并增加支付服务。AI模型研发方面，Meta计划训练出能够媲美行业领先企业的模型，同时扩大Muse付费订阅和AI购物业务，增加数据中心算力投入。此外，公司还将扩充AI智能穿戴设备产品线，并推动旗下社交平台Threads在实时新闻和话题讨论领域超越X。Meta希望通过上述布局扩大广告以外的收入来源，以支撑持续增长的AI基础设施开支。",
+    "sort_time": "1797535986021768",
+    "showTime": "2026-12-18 03:33:06",
+    "time": "2026-12-18 03:33:06",
+    "publish_time": "2026-12-18 03:33:06",
+    "raw_data": {
+      "code": "202612183958321768",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797535986021768",
+      "share": 1,
+      "showTime": "2026-12-18 03:33:06",
+      "stockList": [
+        "105.META",
+        "90.BK0800"
+      ],
+      "summary": "【Meta计划于2027年上半年推出其Muse助手的企业版】据报道，Meta计划于2027年上半年推出其Muse助手的企业版。同时，公司将拓展WhatsApp商业功能，允许第三方企业AI代理接入平台，让用户通过AI预约、购物及安排服务，并增加支付服务。AI模型研发方面，Meta计划训练出能够媲美行业领先企业的模型，同时扩大Muse付费订阅和AI购物业务，增加数据中心算力投入。此外，公司还将扩充AI智能穿戴设备产品线，并推动旗下社交平台Threads在实时新闻和话题讨论领域超越X。Meta希望通过上述布局扩大广告以外的收入来源，以支撑持续增长的AI基础设施开支。",
+      "title": "Meta计划于2027年上半年推出其Muse助手的企业版",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958321768.html",
+    "category": "行业",
+    "importance": 6,
+    "sentiment": "bullish",
+    "related_stocks": [
+      "105.META",
+      "90.BK0800"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 1,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C001",
+          "name": "人工智能",
+          "matched_keyword": "AI"
+        },
+        {
+          "id": "C006",
+          "name": "大数据",
+          "matched_keyword": "数据中心"
+        },
+        {
+          "id": "C011",
+          "name": "算力",
+          "matched_keyword": "算力"
+        },
+        {
+          "id": "C405",
+          "name": "房地产",
+          "matched_keyword": "物业"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C001",
+        "C006",
+        "C011",
+        "C405"
+      ]
+    }
+  },
+  {
+    "id": "260cfd2f97fb1280",
+    "code": "202612183958321615",
+    "title": "国际原油期货结算价大幅收涨",
+    "summary": "国际原油期货结算价大幅收涨。WTI原油期货1月合约结算价报81.51美元/桶，涨幅4.05%。",
+    "content": "国际原油期货结算价大幅收涨。WTI原油期货1月合约结算价报81.51美元/桶，涨幅4.05%。",
+    "full_content": "国际原油期货结算价大幅收涨。WTI原油期货1月合约结算价报81.51美元/桶，涨幅4.05%。",
+    "sort_time": "1797535881021615",
+    "showTime": "2026-12-18 03:31:21",
+    "time": "2026-12-18 03:31:21",
+    "publish_time": "2026-12-18 03:31:21",
+    "raw_data": {
+      "code": "202612183958321615",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797535881021615",
+      "share": 0,
+      "showTime": "2026-12-18 03:31:21",
+      "stockList": [],
+      "summary": "国际原油期货结算价大幅收涨。WTI原油期货1月合约结算价报81.51美元/桶，涨幅4.05%。",
+      "title": "国际原油期货结算价大幅收涨",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958321615.html",
+    "category": "期货",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C506",
+          "name": "石油",
+          "matched_keyword": "原油"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C506"
+      ]
+    }
+  },
+  {
+    "id": "0ccf93d1a6a70547",
+    "code": "202612183958321491",
+    "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+    "summary": "【AI对数学研究的影响被《科学》杂志评为年度头号突破】美国《科学》杂志17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
+    "content": "【AI对数学研究的影响被《科学》杂志评为年度头号突破】美国《科学》杂志17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
+    "full_content": "【AI对数学研究的影响被《科学》杂志评为年度头号突破】美国《科学》杂志17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
+    "sort_time": "1797535502021491",
+    "showTime": "2026-12-18 03:25:02",
+    "time": "2026-12-18 03:25:02",
+    "publish_time": "2026-12-18 03:25:02",
+    "raw_data": {
+      "code": "202612183958321491",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797535502021491",
+      "share": 0,
+      "showTime": "2026-12-18 03:25:02",
+      "stockList": [
+        "90.BK0800",
+        "0.161631"
+      ],
+      "summary": "【AI对数学研究的影响被《科学》杂志评为年度头号突破】美国《科学》杂志17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
+      "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958321491.html",
+    "category": "科技",
+    "importance": 6,
+    "sentiment": "bullish",
+    "related_stocks": [
+      "90.BK0800",
+      "0.161631"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C001",
+          "name": "人工智能",
+          "matched_keyword": "人工智能"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C001"
+      ]
+    }
+  },
+  {
+    "id": "4e19e72d7465f317",
+    "code": "202612183958322151",
+    "title": "伊朗外长阿拉格齐表示 目前与美国没有严肃的谈判进程",
+    "summary": "伊朗外长阿拉格齐表示，目前与美国没有严肃的谈判进程。",
+    "content": "伊朗外长阿拉格齐表示，目前与美国没有严肃的谈判进程。",
+    "full_content": "伊朗外长阿拉格齐表示，目前与美国没有严肃的谈判进程。",
+    "sort_time": "1797535316022151",
+    "showTime": "2026-12-18 03:21:56",
+    "time": "2026-12-18 03:21:56",
+    "publish_time": "2026-12-18 03:21:56",
+    "raw_data": {
+      "code": "202612183958322151",
+      "image": [],
+      "pinglun_Num": 2,
+      "realSort": "1797535316022151",
+      "share": 0,
+      "showTime": "2026-12-18 03:21:56",
+      "stockList": [],
+      "summary": "伊朗外长阿拉格齐表示，目前与美国没有严肃的谈判进程。",
+      "title": "伊朗外长阿拉格齐表示 目前与美国没有严肃的谈判进程",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958322151.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 2,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "76bcd68eca6d609b",
+    "code": "202612183958320910",
+    "title": "在岸人民币兑美元较周三夜盘收盘涨69点",
+    "summary": "【在岸人民币兑美元较周三夜盘收盘涨69点】在岸人民币兑美元（CNY）北京时间03:00收报6.7061元，较周三夜盘收盘涨69点。成交量531.14亿美元。",
+    "content": "【在岸人民币兑美元较周三夜盘收盘涨69点】在岸人民币兑美元（CNY）北京时间03:00收报6.7061元，较周三夜盘收盘涨69点。成交量531.14亿美元。",
+    "full_content": "【在岸人民币兑美元较周三夜盘收盘涨69点】在岸人民币兑美元（CNY）北京时间03:00收报6.7061元，较周三夜盘收盘涨69点。成交量531.14亿美元。",
+    "sort_time": "1797534355020910",
+    "showTime": "2026-12-18 03:05:55",
+    "time": "2026-12-18 03:05:55",
+    "publish_time": "2026-12-18 03:05:55",
+    "raw_data": {
+      "code": "202612183958320910",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797534355020910",
+      "share": 0,
+      "showTime": "2026-12-18 03:05:55",
+      "stockList": [],
+      "summary": "【在岸人民币兑美元较周三夜盘收盘涨69点】在岸人民币兑美元（CNY）北京时间03:00收报6.7061元，较周三夜盘收盘涨69点。成交量531.14亿美元。",
+      "title": "在岸人民币兑美元较周三夜盘收盘涨69点",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958320910.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "615cb579001ec136",
+    "code": "202612183958321063",
+    "title": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决",
+    "summary": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决。",
+    "content": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决。",
+    "full_content": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决。",
+    "sort_time": "1797534196021063",
+    "showTime": "2026-12-18 03:03:16",
+    "time": "2026-12-18 03:03:16",
+    "publish_time": "2026-12-18 03:03:16",
+    "raw_data": {
+      "code": "202612183958321063",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797534196021063",
+      "share": 0,
+      "showTime": "2026-12-18 03:03:16",
+      "stockList": [],
+      "summary": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决。",
+      "title": "美国参议院以压倒性多数投票推翻美国总统特朗普对爱泼斯坦文件法案的否决",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958321063.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "7966379bd9af2e65",
+    "code": "202612183958320620",
+    "title": "墨西哥央行维持隔夜利率在6.25%不变",
+    "summary": "墨西哥央行维持隔夜利率在6.25%不变。",
+    "content": "墨西哥央行维持隔夜利率在6.25%不变。",
+    "full_content": "墨西哥央行维持隔夜利率在6.25%不变。",
+    "sort_time": "1797534051020620",
+    "showTime": "2026-12-18 03:00:51",
+    "time": "2026-12-18 03:00:51",
+    "publish_time": "2026-12-18 03:00:51",
+    "raw_data": {
+      "code": "202612183958320620",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797534051020620",
+      "share": 0,
+      "showTime": "2026-12-18 03:00:51",
+      "stockList": [],
+      "summary": "墨西哥央行维持隔夜利率在6.25%不变。",
+      "title": "墨西哥央行维持隔夜利率在6.25%不变",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958320620.html",
+    "category": "宏观",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [
+        {
+          "id": "I020101",
+          "name": "银行",
+          "level1": "金融业",
+          "level2": "货币金融服务",
+          "matched_keyword": "央行"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "C402",
+          "name": "银行",
+          "matched_keyword": "央行"
+        }
+      ],
+      "industry_ids": [
+        "I020101"
+      ],
+      "concept_ids": [
+        "C402"
+      ]
+    }
+  },
+  {
+    "id": "30219d766d362ad5",
+    "code": "202612183958321875",
+    "title": "以军调查称炮弹初速设置过高致联合国部队设施遭炮击",
+    "summary": "【以军调查称炮弹初速设置过高致联合国部队设施遭炮击】当地时间17日晚，据以色列方面消息，以色列国防军当天公布对16日炮击叙利亚南部联合国维和部队设施事件的最新调查结果。调查显示，由于人为操作失误，炮弹发射初速设置过高，导致炮弹飞越预定目标并击中位于赫尔蒙山叙利亚一侧联合国缓冲区内的一处维和部队设施，造成4名尼泊尔籍维和人员死亡。",
+    "content": "【以军调查称炮弹初速设置过高致联合国部队设施遭炮击】当地时间17日晚，据以色列方面消息，以色列国防军当天公布对16日炮击叙利亚南部联合国维和部队设施事件的最新调查结果。调查显示，由于人为操作失误，炮弹发射初速设置过高，导致炮弹飞越预定目标并击中位于赫尔蒙山叙利亚一侧联合国缓冲区内的一处维和部队设施，造成4名尼泊尔籍维和人员死亡。",
+    "full_content": "【以军调查称炮弹初速设置过高致联合国部队设施遭炮击】当地时间17日晚，据以色列方面消息，以色列国防军当天公布对16日炮击叙利亚南部联合国维和部队设施事件的最新调查结果。调查显示，由于人为操作失误，炮弹发射初速设置过高，导致炮弹飞越预定目标并击中位于赫尔蒙山叙利亚一侧联合国缓冲区内的一处维和部队设施，造成4名尼泊尔籍维和人员死亡。",
+    "sort_time": "1797533532021875",
+    "showTime": "2026-12-18 02:52:12",
+    "time": "2026-12-18 02:52:12",
+    "publish_time": "2026-12-18 02:52:12",
+    "raw_data": {
+      "code": "202612183958321875",
+      "image": [],
+      "pinglun_Num": 2,
+      "realSort": "1797533532021875",
+      "share": 0,
+      "showTime": "2026-12-18 02:52:12",
+      "stockList": [],
+      "summary": "【以军调查称炮弹初速设置过高致联合国部队设施遭炮击】当地时间17日晚，据以色列方面消息，以色列国防军当天公布对16日炮击叙利亚南部联合国维和部队设施事件的最新调查结果。调查显示，由于人为操作失误，炮弹发射初速设置过高，导致炮弹飞越预定目标并击中位于赫尔蒙山叙利亚一侧联合国缓冲区内的一处维和部队设施，造成4名尼泊尔籍维和人员死亡。",
+      "title": "以军调查称炮弹初速设置过高致联合国部队设施遭炮击",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958321875.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 2,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C201",
+          "name": "军工",
+          "matched_keyword": "国防"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C201"
+      ]
+    }
+  },
+  {
+    "id": "55ae5acdda57d038",
+    "code": "202612183958318764",
+    "title": "英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成",
+    "summary": "【英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成】据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。据熟悉相关讨论的知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款Vera Rubin 200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。因相关细节尚未公开而要求匿名的知情人士称，英伟达提议优先获得每小时约5美元的租赁收入，介于5美元和约8美元之间的部分则归云服务商所有。知情人士表示，如果每小时租赁收入超过约8美元，超出部分将由双方分成。",
+    "content": "【英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成】据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。据熟悉相关讨论的知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款Vera Rubin 200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。因相关细节尚未公开而要求匿名的知情人士称，英伟达提议优先获得每小时约5美元的租赁收入，介于5美元和约8美元之间的部分则归云服务商所有。知情人士表示，如果每小时租赁收入超过约8美元，超出部分将由双方分成。",
+    "full_content": "【英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成】据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。据熟悉相关讨论的知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款Vera Rubin 200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。因相关细节尚未公开而要求匿名的知情人士称，英伟达提议优先获得每小时约5美元的租赁收入，介于5美元和约8美元之间的部分则归云服务商所有。知情人士表示，如果每小时租赁收入超过约8美元，超出部分将由双方分成。",
+    "sort_time": "1797533264018764",
+    "showTime": "2026-12-18 02:47:44",
+    "time": "2026-12-18 02:47:44",
+    "publish_time": "2026-12-18 02:47:44",
+    "raw_data": {
+      "code": "202612183958318764",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797533264018764",
+      "share": 2,
+      "showTime": "2026-12-18 02:47:44",
+      "stockList": [
+        "105.NVDA",
+        "90.BK1365"
+      ],
+      "summary": "【英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成】据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。据熟悉相关讨论的知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款Vera Rubin 200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。因相关细节尚未公开而要求匿名的知情人士称，英伟达提议优先获得每小时约5美元的租赁收入，介于5美元和约8美元之间的部分则归云服务商所有。知情人士表示，如果每小时租赁收入超过约8美元，超出部分将由双方分成。",
+      "title": "英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958318764.html",
+    "category": "公司",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "105.NVDA",
+      "90.BK1365"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 2,
+    "tags": {
+      "industries": [
+        {
+          "id": "I010101",
+          "name": "半导体",
+          "level1": "制造业",
+          "level2": "计算机、通信和其他电子设备制造业",
+          "matched_keyword": "芯片"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "C002",
+          "name": "芯片",
+          "matched_keyword": "芯片"
+        },
+        {
+          "id": "C005",
+          "name": "云计算",
+          "matched_keyword": "云服务"
+        },
+        {
+          "id": "C006",
+          "name": "大数据",
+          "matched_keyword": "数据中心"
+        },
+        {
+          "id": "C011",
+          "name": "算力",
+          "matched_keyword": "GPU"
+        }
+      ],
+      "industry_ids": [
+        "I010101"
+      ],
+      "concept_ids": [
+        "C002",
+        "C005",
+        "C006",
+        "C011"
+      ]
+    }
+  },
+  {
+    "id": "0d21937733524b3d",
+    "code": "202612183958318591",
+    "title": "Mistral AI与英伟达联合推出Mistral 5 Nano和Flash",
+    "summary": "MistralAI与英伟达联合推出Mistral5Nano和Flash。",
+    "content": "MistralAI与英伟达联合推出Mistral5Nano和Flash。",
+    "full_content": "MistralAI与英伟达联合推出Mistral5Nano和Flash。",
+    "sort_time": "1797532423018591",
+    "showTime": "2026-12-18 02:33:43",
+    "time": "2026-12-18 02:33:43",
+    "publish_time": "2026-12-18 02:33:43",
+    "raw_data": {
+      "code": "202612183958318591",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797532423018591",
+      "share": 0,
+      "showTime": "2026-12-18 02:33:43",
+      "stockList": [
+        "105.NVDA",
+        "90.BK0800"
+      ],
+      "summary": "MistralAI与英伟达联合推出Mistral5Nano和Flash。",
+      "title": "Mistral AI与英伟达联合推出Mistral 5 Nano和Flash",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958318591.html",
+    "category": "科技",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "105.NVDA",
+      "90.BK0800"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C001",
+          "name": "人工智能",
+          "matched_keyword": "AI"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C001"
+      ]
+    }
+  },
+  {
+    "id": "879a43c3e44432c6",
+    "code": "202612183958318429",
+    "title": "Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版",
+    "summary": "【Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版】Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版，同时实时翻译功能在iPhone和Android上面向Pro、Max和Ultra订阅用户推出测试版。",
+    "content": "【Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版】Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版，同时实时翻译功能在iPhone和Android上面向Pro、Max和Ultra订阅用户推出测试版。",
+    "full_content": "【Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版】Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版，同时实时翻译功能在iPhone和Android上面向Pro、Max和Ultra订阅用户推出测试版。",
+    "sort_time": "1797532318018429",
+    "showTime": "2026-12-18 02:31:58",
+    "time": "2026-12-18 02:31:58",
+    "publish_time": "2026-12-18 02:31:58",
+    "raw_data": {
+      "code": "202612183958318429",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797532318018429",
+      "share": 0,
+      "showTime": "2026-12-18 02:31:58",
+      "stockList": [
+        "105.ANT"
+      ],
+      "summary": "【Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版】Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版，同时实时翻译功能在iPhone和Android上面向Pro、Max和Ultra订阅用户推出测试版。",
+      "title": "Anthropic在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测试版",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958318429.html",
+    "category": "其他",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "105.ANT"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C807",
+          "name": "苹果概念",
+          "matched_keyword": "iPhone"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C807"
+      ]
+    }
+  },
+  {
+    "id": "cde63ade083a2099",
+    "code": "202612183958318076",
+    "title": "道琼斯指数涨2.05% 标普500指数涨3.00% 纳斯达克综合指数涨3.93%",
+    "summary": "道琼斯指数涨2.05%，标普500指数涨3.00%，纳斯达克综合指数涨3.93%。",
+    "content": "道琼斯指数涨2.05%，标普500指数涨3.00%，纳斯达克综合指数涨3.93%。",
+    "full_content": "道琼斯指数涨2.05%，标普500指数涨3.00%，纳斯达克综合指数涨3.93%。",
+    "sort_time": "1797531879018076",
+    "showTime": "2026-12-18 02:24:39",
+    "time": "2026-12-18 02:24:39",
+    "publish_time": "2026-12-18 02:24:39",
+    "raw_data": {
+      "code": "202612183958318076",
+      "image": [],
+      "pinglun_Num": 1,
+      "realSort": "1797531879018076",
+      "share": 0,
+      "showTime": "2026-12-18 02:24:39",
+      "stockList": [],
+      "summary": "道琼斯指数涨2.05%，标普500指数涨3.00%，纳斯达克综合指数涨3.93%。",
+      "title": "道琼斯指数涨2.05% 标普500指数涨3.00% 纳斯达克综合指数涨3.93%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958318076.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 1,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "82cb2ae855e090cb",
+    "code": "202612183958317978",
+    "title": "周四美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元",
+    "summary": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元。",
+    "content": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元。",
+    "full_content": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元。",
+    "sort_time": "1797531386017978",
+    "showTime": "2026-12-18 02:16:26",
+    "time": "2026-12-18 02:16:26",
+    "publish_time": "2026-12-18 02:16:26",
+    "raw_data": {
+      "code": "202612183958317978",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797531386017978",
+      "share": 1,
+      "showTime": "2026-12-18 02:16:26",
+      "stockList": [],
+      "summary": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元。",
+      "title": "周四美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958317978.html",
+    "category": "公司",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 1,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "2eee422dc4e018cf",
+    "code": "202612183958317676",
+    "title": "据伊朗方面消息：伊朗革命卫队称一艘船只在霍尔木兹海峡东部触雷起火",
+    "summary": "据伊朗方面消息，伊朗革命卫队称一艘船只在霍尔木兹海峡东部触雷起火。",
+    "content": "据伊朗方面消息，伊朗革命卫队称一艘船只在霍尔木兹海峡东部触雷起火。",
+    "full_content": "据伊朗方面消息，伊朗革命卫队称一艘船只在霍尔木兹海峡东部触雷起火。",
+    "sort_time": "1797531044017676",
+    "showTime": "2026-12-18 02:10:44",
+    "time": "2026-12-18 02:10:44",
+    "publish_time": "2026-12-18 02:10:44",
+    "raw_data": {
+      "code": "202612183958317676",
+      "image": [],
+      "pinglun_Num": 2,
+      "realSort": "1797531044017676",
+      "share": 0,
+      "showTime": "2026-12-18 02:10:44",
+      "stockList": [],
+      "summary": "据伊朗方面消息，伊朗革命卫队称一艘船只在霍尔木兹海峡东部触雷起火。",
+      "title": "据伊朗方面消息：伊朗革命卫队称一艘船只在霍尔木兹海峡东部触雷起火",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958317676.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 2,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "b9f4273cbddd05f8",
+    "code": "202612183958315595",
+    "title": "纳斯达克100指数涨幅扩大至4%",
+    "summary": "纳斯达克100指数涨幅扩大至4%。",
+    "content": "纳斯达克100指数涨幅扩大至4%。",
+    "full_content": "纳斯达克100指数涨幅扩大至4%。",
+    "sort_time": "1797530468015595",
+    "showTime": "2026-12-18 02:01:08",
+    "time": "2026-12-18 02:01:08",
+    "publish_time": "2026-12-18 02:01:08",
+    "raw_data": {
+      "code": "202612183958315595",
+      "image": [],
+      "pinglun_Num": 3,
+      "realSort": "1797530468015595",
+      "share": 0,
+      "showTime": "2026-12-18 02:01:08",
+      "stockList": [],
+      "summary": "纳斯达克100指数涨幅扩大至4%。",
+      "title": "纳斯达克100指数涨幅扩大至4%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958315595.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 3,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "2a1bb96839313c39",
+    "code": "202612183958315449",
+    "title": "Perplexity今日推出面向工程领域的Perplexity",
+    "summary": "Perplexity今日推出面向工程领域的Perplexity。",
+    "content": "Perplexity今日推出面向工程领域的Perplexity。",
+    "full_content": "Perplexity今日推出面向工程领域的Perplexity。",
+    "sort_time": "1797529422015449",
+    "showTime": "2026-12-18 01:43:42",
+    "time": "2026-12-18 01:43:42",
+    "publish_time": "2026-12-18 01:43:42",
+    "raw_data": {
+      "code": "202612183958315449",
+      "image": [],
+      "pinglun_Num": 1,
+      "realSort": "1797529422015449",
+      "share": 0,
+      "showTime": "2026-12-18 01:43:42",
+      "stockList": [],
+      "summary": "Perplexity今日推出面向工程领域的Perplexity。",
+      "title": "Perplexity今日推出面向工程领域的Perplexity",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958315449.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 1,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "08ff9a4a7bc15a0a",
+    "code": "202612183958315321",
+    "title": "Two Sigma创始人John Overdeck和David Siegel在股权出售中寻求超过200亿美元的估值",
+    "summary": "Two Sigma创始人John Overdeck和David Siegel在股权出售中寻求超过200亿美元的估值。",
+    "content": "Two Sigma创始人John Overdeck和David Siegel在股权出售中寻求超过200亿美元的估值。",
+    "full_content": "Two Sigma创始人John Overdeck和David Siegel在股权出售中寻求超过200亿美元的估值。",
+    "sort_time": "1797529029015321",
+    "showTime": "2026-12-18 01:37:09",
+    "time": "2026-12-18 01:37:09",
+    "publish_time": "2026-12-18 01:37:09",
+    "raw_data": {
+      "code": "202612183958315321",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797529029015321",
+      "share": 0,
+      "showTime": "2026-12-18 01:37:09",
+      "stockList": [],
+      "summary": "Two Sigma创始人John Overdeck和David Siegel在股权出售中寻求超过200亿美元的估值。",
+      "title": "Two Sigma创始人John Overdeck和David Siegel在股权出售中寻求超过200亿美元的估值",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958315321.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "356ff499c8c3ca5d",
+    "code": "202612183958314563",
+    "title": "以防长下令拆除约旦河西岸部分区域定居点前哨",
+    "summary": "【以防长下令拆除约旦河西岸部分区域定居点前哨】以色列国防部长利伯曼当地时间17日晚与司法部长福雷尔、以军总参谋长扎米尔、以色列国家安全总局（辛贝特）局长齐尼等安全与执法部门高层举行会议，商讨应对约旦河西岸的犹太人定居者暴力问题。根据以色列国防部长办公室发布的声明，利伯曼在会上指示拆除位于约旦河西岸A区和B区的以色列犹太人定居点前哨。所谓“前哨”，是指犹太人定居者在未经以色列政府正式“批准”的情况下，在约旦河西岸私自搭建的小型定居点。",
+    "content": "【以防长下令拆除约旦河西岸部分区域定居点前哨】以色列国防部长利伯曼当地时间17日晚与司法部长福雷尔、以军总参谋长扎米尔、以色列国家安全总局（辛贝特）局长齐尼等安全与执法部门高层举行会议，商讨应对约旦河西岸的犹太人定居者暴力问题。根据以色列国防部长办公室发布的声明，利伯曼在会上指示拆除位于约旦河西岸A区和B区的以色列犹太人定居点前哨。所谓“前哨”，是指犹太人定居者在未经以色列政府正式“批准”的情况下，在约旦河西岸私自搭建的小型定居点。",
+    "full_content": "【以防长下令拆除约旦河西岸部分区域定居点前哨】以色列国防部长利伯曼当地时间17日晚与司法部长福雷尔、以军总参谋长扎米尔、以色列国家安全总局（辛贝特）局长齐尼等安全与执法部门高层举行会议，商讨应对约旦河西岸的犹太人定居者暴力问题。根据以色列国防部长办公室发布的声明，利伯曼在会上指示拆除位于约旦河西岸A区和B区的以色列犹太人定居点前哨。所谓“前哨”，是指犹太人定居者在未经以色列政府正式“批准”的情况下，在约旦河西岸私自搭建的小型定居点。",
+    "sort_time": "1797528851014563",
+    "showTime": "2026-12-18 01:34:11",
+    "time": "2026-12-18 01:34:11",
+    "publish_time": "2026-12-18 01:34:11",
+    "raw_data": {
+      "code": "202612183958314563",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797528851014563",
+      "share": 0,
+      "showTime": "2026-12-18 01:34:11",
+      "stockList": [],
+      "summary": "【以防长下令拆除约旦河西岸部分区域定居点前哨】以色列国防部长利伯曼当地时间17日晚与司法部长福雷尔、以军总参谋长扎米尔、以色列国家安全总局（辛贝特）局长齐尼等安全与执法部门高层举行会议，商讨应对约旦河西岸的犹太人定居者暴力问题。根据以色列国防部长办公室发布的声明，利伯曼在会上指示拆除位于约旦河西岸A区和B区的以色列犹太人定居点前哨。所谓“前哨”，是指犹太人定居者在未经以色列政府正式“批准”的情况下，在约旦河西岸私自搭建的小型定居点。",
+      "title": "以防长下令拆除约旦河西岸部分区域定居点前哨",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958314563.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C201",
+          "name": "军工",
+          "matched_keyword": "国防"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C201"
+      ]
+    }
+  },
+  {
+    "id": "85a3571c0320de3f",
+    "code": "202612183958311763",
+    "title": "据报道：微软在席位增长大幅放缓后未披露Copilot数据",
+    "summary": "据报道，微软在席位增长大幅放缓后未披露Copilot数据。",
+    "content": "据报道，微软在席位增长大幅放缓后未披露Copilot数据。",
+    "full_content": "据报道，微软在席位增长大幅放缓后未披露Copilot数据。",
+    "sort_time": "1797528139011763",
+    "showTime": "2026-12-18 01:22:19",
+    "time": "2026-12-18 01:22:19",
+    "publish_time": "2026-12-18 01:22:19",
+    "raw_data": {
+      "code": "202612183958311763",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797528139011763",
+      "share": 0,
+      "showTime": "2026-12-18 01:22:19",
+      "stockList": [
+        "105.MSFT"
+      ],
+      "summary": "据报道，微软在席位增长大幅放缓后未披露Copilot数据。",
+      "title": "据报道：微软在席位增长大幅放缓后未披露Copilot数据",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958311763.html",
+    "category": "其他",
+    "importance": 6,
+    "sentiment": "bullish",
+    "related_stocks": [
+      "105.MSFT"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "add2bd8569de2bcf",
+    "code": "202612183958309278",
+    "title": "据报道：OpenAI、谷歌和Meta Platforms因人工智能对隐私构成威胁而受到质询",
+    "summary": "据报道，OpenAI、谷歌和Meta Platforms因人工智能对隐私构成威胁而受到质询。",
+    "content": "据报道，OpenAI、谷歌和Meta Platforms因人工智能对隐私构成威胁而受到质询。",
+    "full_content": "据报道，OpenAI、谷歌和Meta Platforms因人工智能对隐私构成威胁而受到质询。",
+    "sort_time": "1797527697009278",
+    "showTime": "2026-12-18 01:14:57",
+    "time": "2026-12-18 01:14:57",
+    "publish_time": "2026-12-18 01:14:57",
+    "raw_data": {
+      "code": "202612183958309278",
+      "image": [],
+      "pinglun_Num": 3,
+      "realSort": "1797527697009278",
+      "share": 0,
+      "showTime": "2026-12-18 01:14:57",
+      "stockList": [
+        "90.BK0800",
+        "150.012322"
+      ],
+      "summary": "据报道，OpenAI、谷歌和Meta Platforms因人工智能对隐私构成威胁而受到质询。",
+      "title": "据报道：OpenAI、谷歌和Meta Platforms因人工智能对隐私构成威胁而受到质询",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958309278.html",
+    "category": "科技",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "90.BK0800",
+      "150.012322"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 3,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C001",
+          "name": "人工智能",
+          "matched_keyword": "人工智能"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C001"
+      ]
+    }
+  },
+  {
+    "id": "11f79979d79356c8",
+    "code": "202612183958309365",
+    "title": "美股涨幅继续扩大",
+    "summary": "【美股涨幅继续扩大】美股涨幅继续扩大，截至目前，道琼斯指数涨2%，标普500指数涨2.80%，纳斯达克综合指数涨3.64%。",
+    "content": "【美股涨幅继续扩大】美股涨幅继续扩大，截至目前，道琼斯指数涨2%，标普500指数涨2.80%，纳斯达克综合指数涨3.64%。",
+    "full_content": "【美股涨幅继续扩大】美股涨幅继续扩大，截至目前，道琼斯指数涨2%，标普500指数涨2.80%，纳斯达克综合指数涨3.64%。",
+    "sort_time": "1797527430009365",
+    "showTime": "2026-12-18 01:10:30",
+    "time": "2026-12-18 01:10:30",
+    "publish_time": "2026-12-18 01:10:30",
+    "raw_data": {
+      "code": "202612183958309365",
+      "image": [],
+      "pinglun_Num": 1,
+      "realSort": "1797527430009365",
+      "share": 2,
+      "showTime": "2026-12-18 01:10:30",
+      "stockList": [],
+      "summary": "【美股涨幅继续扩大】美股涨幅继续扩大，截至目前，道琼斯指数涨2%，标普500指数涨2.80%，纳斯达克综合指数涨3.64%。",
+      "title": "美股涨幅继续扩大",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958309365.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 1,
+    "share_count": 2,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "dcdc060d3e46d4fe",
+    "code": "202612183958306679",
+    "title": "Box与Anthropic扩大在企业智能体内容方面的合作协议",
+    "summary": "Box与Anthropic扩大在企业智能体内容方面的合作协议。",
+    "content": "Box与Anthropic扩大在企业智能体内容方面的合作协议。",
+    "full_content": "Box与Anthropic扩大在企业智能体内容方面的合作协议。",
+    "sort_time": "1797526970006679",
+    "showTime": "2026-12-18 01:02:50",
+    "time": "2026-12-18 01:02:50",
+    "publish_time": "2026-12-18 01:02:50",
+    "raw_data": {
+      "code": "202612183958306679",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797526970006679",
+      "share": 0,
+      "showTime": "2026-12-18 01:02:50",
+      "stockList": [
+        "106.BOX"
+      ],
+      "summary": "Box与Anthropic扩大在企业智能体内容方面的合作协议。",
+      "title": "Box与Anthropic扩大在企业智能体内容方面的合作协议",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958306679.html",
+    "category": "其他",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "106.BOX"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "1e60c46278fb2e44",
+    "code": "202612183958305517",
+    "title": "房地美数据显示：美国30年期固定利率抵押贷款在12月17日当周平均利率为7.15% 前一周为7.23%",
+    "summary": "房地美数据显示，美国30年期固定利率抵押贷款在12月17日当周平均利率为7.15%，前一周为7.23%。",
+    "content": "房地美数据显示，美国30年期固定利率抵押贷款在12月17日当周平均利率为7.15%，前一周为7.23%。",
+    "full_content": "房地美数据显示，美国30年期固定利率抵押贷款在12月17日当周平均利率为7.15%，前一周为7.23%。",
+    "sort_time": "1797526844005517",
+    "showTime": "2026-12-18 01:00:44",
+    "time": "2026-12-18 01:00:44",
+    "publish_time": "2026-12-18 01:00:44",
+    "raw_data": {
+      "code": "202612183958305517",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797526844005517",
+      "share": 0,
+      "showTime": "2026-12-18 01:00:44",
+      "stockList": [],
+      "summary": "房地美数据显示，美国30年期固定利率抵押贷款在12月17日当周平均利率为7.15%，前一周为7.23%。",
+      "title": "房地美数据显示：美国30年期固定利率抵押贷款在12月17日当周平均利率为7.15% 前一周为7.23%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958305517.html",
+    "category": "宏观",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "81da93435bcf3291",
+    "code": "202612183958305643",
+    "title": "惠誉表示：人工智能应用的日益普及可能会给欧洲银行的存款成本带来压力",
+    "summary": "惠誉表示，人工智能应用的日益普及可能会给欧洲银行的存款成本带来压力。",
+    "content": "惠誉表示，人工智能应用的日益普及可能会给欧洲银行的存款成本带来压力。",
+    "full_content": "惠誉表示，人工智能应用的日益普及可能会给欧洲银行的存款成本带来压力。",
+    "sort_time": "1797526772005643",
+    "showTime": "2026-12-18 00:59:32",
+    "time": "2026-12-18 00:59:32",
+    "publish_time": "2026-12-18 00:59:32",
+    "raw_data": {
+      "code": "202612183958305643",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797526772005643",
+      "share": 1,
+      "showTime": "2026-12-18 00:59:32",
+      "stockList": [
+        "90.BK1283",
+        "90.BK0800"
+      ],
+      "summary": "惠誉表示，人工智能应用的日益普及可能会给欧洲银行的存款成本带来压力。",
+      "title": "惠誉表示：人工智能应用的日益普及可能会给欧洲银行的存款成本带来压力",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958305643.html",
+    "category": "科技",
+    "importance": 6,
+    "sentiment": "neutral",
+    "related_stocks": [
+      "90.BK1283",
+      "90.BK0800"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 0,
+    "share_count": 1,
+    "tags": {
+      "industries": [
+        {
+          "id": "I020101",
+          "name": "银行",
+          "level1": "金融业",
+          "level2": "货币金融服务",
+          "matched_keyword": "银行"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "C001",
+          "name": "人工智能",
+          "matched_keyword": "人工智能"
+        },
+        {
+          "id": "C402",
+          "name": "银行",
+          "matched_keyword": "银行"
+        }
+      ],
+      "industry_ids": [
+        "I020101"
+      ],
+      "concept_ids": [
+        "C001",
+        "C402"
+      ]
+    }
+  },
+  {
+    "id": "94df640492d6a52d",
+    "code": "202612183958304116",
+    "title": "美国3年期国债收益率日内上涨10个基点 至4.80%",
+    "summary": "美国3年期国债收益率日内上涨10个基点，至4.80%。",
+    "content": "美国3年期国债收益率日内上涨10个基点，至4.80%。",
+    "full_content": "美国3年期国债收益率日内上涨10个基点，至4.80%。",
+    "sort_time": "1797526320004116",
+    "showTime": "2026-12-18 00:52:00",
+    "time": "2026-12-18 00:52:00",
+    "publish_time": "2026-12-18 00:52:00",
+    "raw_data": {
+      "code": "202612183958304116",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797526320004116",
+      "share": 0,
+      "showTime": "2026-12-18 00:52:00",
+      "stockList": [],
+      "summary": "美国3年期国债收益率日内上涨10个基点，至4.80%。",
+      "title": "美国3年期国债收益率日内上涨10个基点 至4.80%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958304116.html",
+    "category": "债券",
+    "importance": 5,
+    "sentiment": "bullish",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "cbc7b58ed5c5281b",
+    "code": "202612183958304015",
+    "title": "费城半导体指数日内涨幅扩大至7%",
+    "summary": "【费城半导体指数日内涨幅扩大至7%】费城半导体指数日内涨幅扩大至7%。英伟达股价上涨10.53%，博通股价上涨5.55%，超威半导体股价上涨9.16%，阿斯麦股价上涨5.14%，英特尔股价上涨7.82%。",
+    "content": "【费城半导体指数日内涨幅扩大至7%】费城半导体指数日内涨幅扩大至7%。英伟达股价上涨10.53%，博通股价上涨5.55%，超威半导体股价上涨9.16%，阿斯麦股价上涨5.14%，英特尔股价上涨7.82%。",
+    "full_content": "【费城半导体指数日内涨幅扩大至7%】费城半导体指数日内涨幅扩大至7%。英伟达股价上涨10.53%，博通股价上涨5.55%，超威半导体股价上涨9.16%，阿斯麦股价上涨5.14%，英特尔股价上涨7.82%。",
+    "sort_time": "1797526077004015",
+    "showTime": "2026-12-18 00:47:57",
+    "time": "2026-12-18 00:47:57",
+    "publish_time": "2026-12-18 00:47:57",
+    "raw_data": {
+      "code": "202612183958304015",
+      "image": [],
+      "pinglun_Num": 7,
+      "realSort": "1797526077004015",
+      "share": 2,
+      "showTime": "2026-12-18 00:47:57",
+      "stockList": [
+        "90.BK1036",
+        "90.BK0459"
+      ],
+      "summary": "【费城半导体指数日内涨幅扩大至7%】费城半导体指数日内涨幅扩大至7%。英伟达股价上涨10.53%，博通股价上涨5.55%，超威半导体股价上涨9.16%，阿斯麦股价上涨5.14%，英特尔股价上涨7.82%。",
+      "title": "费城半导体指数日内涨幅扩大至7%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958304015.html",
+    "category": "科技",
+    "importance": 6,
+    "sentiment": "bullish",
+    "related_stocks": [
+      "90.BK1036",
+      "90.BK0459"
+    ],
+    "has_stock_mention": true,
+    "comment_count": 7,
+    "share_count": 2,
+    "tags": {
+      "industries": [
+        {
+          "id": "I010101",
+          "name": "半导体",
+          "level1": "制造业",
+          "level2": "计算机、通信和其他电子设备制造业",
+          "matched_keyword": "半导体"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "C002",
+          "name": "芯片",
+          "matched_keyword": "半导体"
+        }
+      ],
+      "industry_ids": [
+        "I010101"
+      ],
+      "concept_ids": [
+        "C002"
+      ]
+    }
+  },
+  {
+    "id": "64979571bc6391c4",
+    "code": "202612183958303443",
+    "title": "美股三大股指涨幅扩大",
+    "summary": "【美股三大股指涨幅扩大】美股盘中，三大股指涨幅扩大。 道指涨904.82点，涨幅1.89%，报48821.24点；纳指涨848.71点，涨幅3.62%，报24297.21点；标普500指数涨190.65点，涨幅2.73%，报7164.73点。",
+    "content": "【美股三大股指涨幅扩大】美股盘中，三大股指涨幅扩大。 道指涨904.82点，涨幅1.89%，报48821.24点；纳指涨848.71点，涨幅3.62%，报24297.21点；标普500指数涨190.65点，涨幅2.73%，报7164.73点。",
+    "full_content": "【美股三大股指涨幅扩大】美股盘中，三大股指涨幅扩大。 道指涨904.82点，涨幅1.89%，报48821.24点；纳指涨848.71点，涨幅3.62%，报24297.21点；标普500指数涨190.65点，涨幅2.73%，报7164.73点。",
+    "sort_time": "1797526038003443",
+    "showTime": "2026-12-18 00:47:18",
+    "time": "2026-12-18 00:47:18",
+    "publish_time": "2026-12-18 00:47:18",
+    "raw_data": {
+      "code": "202612183958303443",
+      "image": [],
+      "pinglun_Num": 4,
+      "realSort": "1797526038003443",
+      "share": 2,
+      "showTime": "2026-12-18 00:47:18",
+      "stockList": [],
+      "summary": "【美股三大股指涨幅扩大】美股盘中，三大股指涨幅扩大。 道指涨904.82点，涨幅1.89%，报48821.24点；纳指涨848.71点，涨幅3.62%，报24297.21点；标普500指数涨190.65点，涨幅2.73%，报7164.73点。",
+      "title": "美股三大股指涨幅扩大",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958303443.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 4,
+    "share_count": 2,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "55fe6d68fecf3e27",
+    "code": "202612183958303611",
+    "title": "欧洲主要股指集体收涨 德国DAX30指数涨1.53%",
+    "summary": "【欧洲主要股指集体收涨 德国DAX30指数涨1.53%】欧洲主要股指集体收涨，德国DAX30指数涨1.53%，英国富时100指数涨0.96%，法国CAC40指数涨0.77%，欧洲斯托克50指数涨1.71%。",
+    "content": "【欧洲主要股指集体收涨 德国DAX30指数涨1.53%】欧洲主要股指集体收涨，德国DAX30指数涨1.53%，英国富时100指数涨0.96%，法国CAC40指数涨0.77%，欧洲斯托克50指数涨1.71%。",
+    "full_content": "【欧洲主要股指集体收涨 德国DAX30指数涨1.53%】欧洲主要股指集体收涨，德国DAX30指数涨1.53%，英国富时100指数涨0.96%，法国CAC40指数涨0.77%，欧洲斯托克50指数涨1.71%。",
+    "sort_time": "1797525717003611",
+    "showTime": "2026-12-18 00:41:57",
+    "time": "2026-12-18 00:41:57",
+    "publish_time": "2026-12-18 00:41:57",
+    "raw_data": {
+      "code": "202612183958303611",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797525717003611",
+      "share": 0,
+      "showTime": "2026-12-18 00:41:57",
+      "stockList": [],
+      "summary": "【欧洲主要股指集体收涨 德国DAX30指数涨1.53%】欧洲主要股指集体收涨，德国DAX30指数涨1.53%，英国富时100指数涨0.96%，法国CAC40指数涨0.77%，欧洲斯托克50指数涨1.71%。",
+      "title": "欧洲主要股指集体收涨 德国DAX30指数涨1.53%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958303611.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "f951e4bfdef96ad6",
+    "code": "202612183958299740",
+    "title": "交易员增加英国央行加息押注 预计明年加息三次 每次25个基点",
+    "summary": "交易员增加英国央行加息押注，预计明年加息三次，每次25个基点。",
+    "content": "交易员增加英国央行加息押注，预计明年加息三次，每次25个基点。",
+    "full_content": "交易员增加英国央行加息押注，预计明年加息三次，每次25个基点。",
+    "sort_time": "1797525241099740",
+    "showTime": "2026-12-18 00:34:01",
+    "time": "2026-12-18 00:34:01",
+    "publish_time": "2026-12-18 00:34:01",
+    "raw_data": {
+      "code": "202612183958299740",
+      "image": [],
+      "pinglun_Num": 4,
+      "realSort": "1797525241099740",
+      "share": 0,
+      "showTime": "2026-12-18 00:34:01",
+      "stockList": [],
+      "summary": "交易员增加英国央行加息押注，预计明年加息三次，每次25个基点。",
+      "title": "交易员增加英国央行加息押注 预计明年加息三次 每次25个基点",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958299740.html",
+    "category": "宏观",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 4,
+    "share_count": 0,
+    "tags": {
+      "industries": [
+        {
+          "id": "I020101",
+          "name": "银行",
+          "level1": "金融业",
+          "level2": "货币金融服务",
+          "matched_keyword": "央行"
+        }
+      ],
+      "concepts": [
+        {
+          "id": "C402",
+          "name": "银行",
+          "matched_keyword": "央行"
+        }
+      ],
+      "industry_ids": [
+        "I020101"
+      ],
+      "concept_ids": [
+        "C402"
+      ]
+    }
+  },
+  {
+    "id": "dc991ff3121eabe5",
+    "code": "202612183958299145",
+    "title": "WTI原油期货价格涨超4%",
+    "summary": "WTI原油期货价格涨4.04%，报81.092美元/桶；布伦特原油期货价格涨3.64%，报89.314美元/桶。",
+    "content": "WTI原油期货价格涨4.04%，报81.092美元/桶；布伦特原油期货价格涨3.64%，报89.314美元/桶。",
+    "full_content": "WTI原油期货价格涨4.04%，报81.092美元/桶；布伦特原油期货价格涨3.64%，报89.314美元/桶。",
+    "sort_time": "1797525221099145",
+    "showTime": "2026-12-18 00:33:41",
+    "time": "2026-12-18 00:33:41",
+    "publish_time": "2026-12-18 00:33:41",
+    "raw_data": {
+      "code": "202612183958299145",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797525221099145",
+      "share": 0,
+      "showTime": "2026-12-18 00:33:41",
+      "stockList": [],
+      "summary": "WTI原油期货价格涨4.04%，报81.092美元/桶；布伦特原油期货价格涨3.64%，报89.314美元/桶。",
+      "title": "WTI原油期货价格涨超4%",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958299145.html",
+    "category": "期货",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C506",
+          "name": "石油",
+          "matched_keyword": "原油"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C506"
+      ]
+    }
+  },
+  {
+    "id": "067da4d8baa3b000",
+    "code": "202612183958299890",
+    "title": "日本政府今日修订安保三文件",
+    "summary": "【日本政府今日修订安保三文件】据日本媒体此前报道，日本政府将于今天（12月18日）正式修订“安保三文件”。17日，日本政府公布新版《防卫力整备计划》全文。该计划提出，为了强化所谓“反击能力”，也就是对敌基地攻击能力，日本计划引进一艘搭载导弹垂直发射系统的潜艇，预计2036年度开始部署。",
+    "content": "【日本政府今日修订安保三文件】据日本媒体此前报道，日本政府将于今天（12月18日）正式修订“安保三文件”。17日，日本政府公布新版《防卫力整备计划》全文。该计划提出，为了强化所谓“反击能力”，也就是对敌基地攻击能力，日本计划引进一艘搭载导弹垂直发射系统的潜艇，预计2036年度开始部署。",
+    "full_content": "【日本政府今日修订安保三文件】据日本媒体此前报道，日本政府将于今天（12月18日）正式修订“安保三文件”。17日，日本政府公布新版《防卫力整备计划》全文。该计划提出，为了强化所谓“反击能力”，也就是对敌基地攻击能力，日本计划引进一艘搭载导弹垂直发射系统的潜艇，预计2036年度开始部署。",
+    "sort_time": "1797525077099890",
+    "showTime": "2026-12-18 00:31:17",
+    "time": "2026-12-18 00:31:17",
+    "publish_time": "2026-12-18 00:31:17",
+    "raw_data": {
+      "code": "202612183958299890",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797525077099890",
+      "share": 1,
+      "showTime": "2026-12-18 00:31:17",
+      "stockList": [],
+      "summary": "【日本政府今日修订安保三文件】据日本媒体此前报道，日本政府将于今天（12月18日）正式修订“安保三文件”。17日，日本政府公布新版《防卫力整备计划》全文。该计划提出，为了强化所谓“反击能力”，也就是对敌基地攻击能力，日本计划引进一艘搭载导弹垂直发射系统的潜艇，预计2036年度开始部署。",
+      "title": "日本政府今日修订安保三文件",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958299890.html",
+    "category": "其他",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 1,
+    "tags": {
+      "industries": [],
+      "concepts": [],
+      "industry_ids": [],
+      "concept_ids": []
+    }
+  },
+  {
+    "id": "080fcade8cb11ac4",
+    "code": "202612183958298665",
+    "title": "海德鲁出价3000万美元竞购波兰铝加工厂",
+    "summary": "【海德鲁出价3000万美元竞购波兰铝加工厂】挪威海德鲁公司（Hydro）周四表示，已提交2800万欧元（3000万美元）的报价，拟收购波兰瓦尔奇（Wacz）一家铝挤压工厂的资产。",
+    "content": "【海德鲁出价3000万美元竞购波兰铝加工厂】挪威海德鲁公司（Hydro）周四表示，已提交2800万欧元（3000万美元）的报价，拟收购波兰瓦尔奇（Wacz）一家铝挤压工厂的资产。",
+    "full_content": "【海德鲁出价3000万美元竞购波兰铝加工厂】挪威海德鲁公司（Hydro）周四表示，已提交2800万欧元（3000万美元）的报价，拟收购波兰瓦尔奇（Wacz）一家铝挤压工厂的资产。",
+    "sort_time": "1797524996098665",
+    "showTime": "2026-12-18 00:29:56",
+    "time": "2026-12-18 00:29:56",
+    "publish_time": "2026-12-18 00:29:56",
+    "raw_data": {
+      "code": "202612183958298665",
+      "image": [],
+      "pinglun_Num": 0,
+      "realSort": "1797524996098665",
+      "share": 0,
+      "showTime": "2026-12-18 00:29:56",
+      "stockList": [],
+      "summary": "【海德鲁出价3000万美元竞购波兰铝加工厂】挪威海德鲁公司（Hydro）周四表示，已提交2800万欧元（3000万美元）的报价，拟收购波兰瓦尔奇（Wacz）一家铝挤压工厂的资产。",
+      "title": "海德鲁出价3000万美元竞购波兰铝加工厂",
+      "titleColor": 0
+    },
+    "source": "东方财富快讯",
+    "url": "https://kuaixun.eastmoney.com/news/202612183958298665.html",
+    "category": "期货",
+    "importance": 5,
+    "sentiment": "neutral",
+    "related_stocks": [],
+    "has_stock_mention": false,
+    "comment_count": 0,
+    "share_count": 0,
+    "tags": {
+      "industries": [],
+      "concepts": [
+        {
+          "id": "C501",
+          "name": "有色金属",
+          "matched_keyword": "铝"
+        }
+      ],
+      "industry_ids": [],
+      "concept_ids": [
+        "C501"
+      ]
+    }
+  },
+  {
     "id": "4a8ed3750b1e40db",
     "code": "202612183958298226",
     "title": "英伟达日内涨幅扩大至10%",
@@ -13,9 +1897,9 @@
     "raw_data": {
       "code": "202612183958298226",
       "image": [],
-      "pinglun_Num": 0,
+      "pinglun_Num": 14,
       "realSort": "1797524746098226",
-      "share": 0,
+      "share": 4,
       "showTime": "2026-12-18 00:25:46",
       "stockList": [
         "105.NVDA",
@@ -35,8 +1919,8 @@
       "90.BK1161"
     ],
     "has_stock_mention": true,
-    "comment_count": 0,
-    "share_count": 0,
+    "comment_count": 14,
+    "share_count": 4,
     "tags": {
       "industries": [],
       "concepts": [],
@@ -97,9 +1981,9 @@
     "raw_data": {
       "code": "202612183958296450",
       "image": [],
-      "pinglun_Num": 0,
+      "pinglun_Num": 5,
       "realSort": "1797524421096450",
-      "share": 0,
+      "share": 1,
       "showTime": "2026-12-18 00:20:21",
       "stockList": [],
       "summary": "【美众议院推翻特朗普对公开更多爱泼斯坦案文件法案的否决】美国众议院当地时间17日以压倒性多数推翻美国总统特朗普对一项要求强制公开更多与爱泼斯坦案相关文件的法案的否决，并将其送交参议院。据悉，该法案要求美国政府公布更多与美国已故富商杰弗里·爱泼斯坦案有关的文件。如果参议院也投票推翻特朗普的否决，该法案将自动成为法律。",
@@ -113,8 +1997,8 @@
     "sentiment": "neutral",
     "related_stocks": [],
     "has_stock_mention": false,
-    "comment_count": 0,
-    "share_count": 0,
+    "comment_count": 5,
+    "share_count": 1,
     "tags": {
       "industries": [],
       "concepts": [],
@@ -275,7 +2159,7 @@
     "raw_data": {
       "code": "202612173958292229",
       "image": [],
-      "pinglun_Num": 0,
+      "pinglun_Num": 1,
       "realSort": "1797523178092229",
       "share": 1,
       "showTime": "2026-12-17 23:59:38",
@@ -291,7 +2175,7 @@
     "sentiment": "neutral",
     "related_stocks": [],
     "has_stock_mention": false,
-    "comment_count": 0,
+    "comment_count": 1,
     "share_count": 1,
     "tags": {
       "industries": [],
@@ -385,7 +2269,7 @@
     "raw_data": {
       "code": "202612173958291065",
       "image": [],
-      "pinglun_Num": 3,
+      "pinglun_Num": 6,
       "realSort": "1797522985091065",
       "share": 1,
       "showTime": "2026-12-17 23:56:25",
@@ -407,7 +2291,7 @@
       "90.BK0922"
     ],
     "has_stock_mention": true,
-    "comment_count": 3,
+    "comment_count": 6,
     "share_count": 1,
     "tags": {
       "industries": [],
@@ -491,1954 +2375,6 @@
       "concept_ids": [
         "C402"
       ]
-    }
-  },
-  {
-    "id": "28f899baa07d1c35",
-    "code": "202612173958287639",
-    "title": "惠誉：2027年全球石油市场供应过剩将加剧 导致油价走低",
-    "summary": "【惠誉：2027年全球石油市场供应过剩将加剧 导致油价走低】惠誉表示，2027年全球石油市场供应过剩将加剧，导致油价走低。预计布伦特原油价格将从2026年的每桶90美元降至2027年的每桶80美元。",
-    "content": "【惠誉：2027年全球石油市场供应过剩将加剧 导致油价走低】惠誉表示，2027年全球石油市场供应过剩将加剧，导致油价走低。预计布伦特原油价格将从2026年的每桶90美元降至2027年的每桶80美元。",
-    "full_content": "【惠誉：2027年全球石油市场供应过剩将加剧 导致油价走低】惠誉表示，2027年全球石油市场供应过剩将加剧，导致油价走低。预计布伦特原油价格将从2026年的每桶90美元降至2027年的每桶80美元。",
-    "sort_time": "1797522423087639",
-    "showTime": "2026-12-17 23:47:03",
-    "time": "2026-12-17 23:47:03",
-    "publish_time": "2026-12-17 23:47:03",
-    "raw_data": {
-      "code": "202612173958287639",
-      "image": [],
-      "pinglun_Num": 2,
-      "realSort": "1797522423087639",
-      "share": 0,
-      "showTime": "2026-12-17 23:47:03",
-      "stockList": [
-        "90.BK0464"
-      ],
-      "summary": "【惠誉：2027年全球石油市场供应过剩将加剧 导致油价走低】惠誉表示，2027年全球石油市场供应过剩将加剧，导致油价走低。预计布伦特原油价格将从2026年的每桶90美元降至2027年的每桶80美元。",
-      "title": "惠誉：2027年全球石油市场供应过剩将加剧 导致油价走低",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958287639.html",
-    "category": "期货",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK0464"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 2,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C506",
-          "name": "石油",
-          "matched_keyword": "原油"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C506"
-      ]
-    }
-  },
-  {
-    "id": "4148231942a4d489",
-    "code": "202612173958287862",
-    "title": "卢特尼克称此前不知道特朗普买卖英伟达股票",
-    "summary": "卢特尼克称此前不知道特朗普买卖英伟达股票。",
-    "content": "卢特尼克称此前不知道特朗普买卖英伟达股票。",
-    "full_content": "卢特尼克称此前不知道特朗普买卖英伟达股票。",
-    "sort_time": "1797522349087862",
-    "showTime": "2026-12-17 23:45:49",
-    "time": "2026-12-17 23:45:49",
-    "publish_time": "2026-12-17 23:45:49",
-    "raw_data": {
-      "code": "202612173958287862",
-      "image": [],
-      "pinglun_Num": 4,
-      "realSort": "1797522349087862",
-      "share": 0,
-      "showTime": "2026-12-17 23:45:49",
-      "stockList": [
-        "105.NVDA",
-        "90.BK1161"
-      ],
-      "summary": "卢特尼克称此前不知道特朗普买卖英伟达股票。",
-      "title": "卢特尼克称此前不知道特朗普买卖英伟达股票",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958287862.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "105.NVDA",
-      "90.BK1161"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 4,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "0ef2d5a0fe56583d",
-    "code": "202612173958284551",
-    "title": "德国明年发债规模拟创纪录 为扩大国防和基建支出筹资",
-    "summary": "【德国明年发债规模拟创纪录 为扩大国防和基建支出筹资】德国计划2027年发行5,960亿欧元（6,370亿美元）联邦政府债券，将发债规模推升至历史新高，为增加国防和基础设施支出筹措资金。这一规模较2026年的5,250亿欧元增加约13%。",
-    "content": "【德国明年发债规模拟创纪录 为扩大国防和基建支出筹资】德国计划2027年发行5,960亿欧元（6,370亿美元）联邦政府债券，将发债规模推升至历史新高，为增加国防和基础设施支出筹措资金。这一规模较2026年的5,250亿欧元增加约13%。",
-    "full_content": "【德国明年发债规模拟创纪录 为扩大国防和基建支出筹资】德国计划2027年发行5,960亿欧元（6,370亿美元）联邦政府债券，将发债规模推升至历史新高，为增加国防和基础设施支出筹措资金。这一规模较2026年的5,250亿欧元增加约13%。",
-    "sort_time": "1797521962084551",
-    "showTime": "2026-12-17 23:39:22",
-    "time": "2026-12-17 23:39:22",
-    "publish_time": "2026-12-17 23:39:22",
-    "raw_data": {
-      "code": "202612173958284551",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797521962084551",
-      "share": 0,
-      "showTime": "2026-12-17 23:39:22",
-      "stockList": [
-        "90.BK0425"
-      ],
-      "summary": "【德国明年发债规模拟创纪录 为扩大国防和基建支出筹资】德国计划2027年发行5,960亿欧元（6,370亿美元）联邦政府债券，将发债规模推升至历史新高，为增加国防和基础设施支出筹措资金。这一规模较2026年的5,250亿欧元增加约13%。",
-      "title": "德国明年发债规模拟创纪录 为扩大国防和基建支出筹资",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958284551.html",
-    "category": "债券",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK0425"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 0,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C201",
-          "name": "军工",
-          "matched_keyword": "国防"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C201"
-      ]
-    }
-  },
-  {
-    "id": "6d45907536c82263",
-    "code": "202612173958284681",
-    "title": "美国众议院已掌握足够票数 以推翻特朗普对最新爱泼斯坦法案的否决",
-    "summary": "美国众议院已掌握足够票数，以推翻特朗普对最新爱泼斯坦法案的否决。",
-    "content": "美国众议院已掌握足够票数，以推翻特朗普对最新爱泼斯坦法案的否决。",
-    "full_content": "美国众议院已掌握足够票数，以推翻特朗普对最新爱泼斯坦法案的否决。",
-    "sort_time": "1797521909084681",
-    "showTime": "2026-12-17 23:38:29",
-    "time": "2026-12-17 23:38:29",
-    "publish_time": "2026-12-17 23:38:29",
-    "raw_data": {
-      "code": "202612173958284681",
-      "image": [],
-      "pinglun_Num": 2,
-      "realSort": "1797521909084681",
-      "share": 2,
-      "showTime": "2026-12-17 23:38:29",
-      "stockList": [],
-      "summary": "美国众议院已掌握足够票数，以推翻特朗普对最新爱泼斯坦法案的否决。",
-      "title": "美国众议院已掌握足够票数 以推翻特朗普对最新爱泼斯坦法案的否决",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958284681.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 2,
-    "share_count": 2,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "3ab4704e989e98fb",
-    "code": "202612173958282097",
-    "title": "英国央行行长贝利表示：不排除将不得不加息的可能性",
-    "summary": "英国央行行长贝利表示，不排除将不得不加息的可能性。",
-    "content": "英国央行行长贝利表示，不排除将不得不加息的可能性。",
-    "full_content": "英国央行行长贝利表示，不排除将不得不加息的可能性。",
-    "sort_time": "1797521516082097",
-    "showTime": "2026-12-17 23:31:56",
-    "time": "2026-12-17 23:31:56",
-    "publish_time": "2026-12-17 23:31:56",
-    "raw_data": {
-      "code": "202612173958282097",
-      "image": [],
-      "pinglun_Num": 1,
-      "realSort": "1797521516082097",
-      "share": 2,
-      "showTime": "2026-12-17 23:31:56",
-      "stockList": [],
-      "summary": "英国央行行长贝利表示，不排除将不得不加息的可能性。",
-      "title": "英国央行行长贝利表示：不排除将不得不加息的可能性",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958282097.html",
-    "category": "宏观",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 1,
-    "share_count": 2,
-    "tags": {
-      "industries": [
-        {
-          "id": "I020101",
-          "name": "银行",
-          "level1": "金融业",
-          "level2": "货币金融服务",
-          "matched_keyword": "央行"
-        }
-      ],
-      "concepts": [
-        {
-          "id": "C402",
-          "name": "银行",
-          "matched_keyword": "央行"
-        }
-      ],
-      "industry_ids": [
-        "I020101"
-      ],
-      "concept_ids": [
-        "C402"
-      ]
-    }
-  },
-  {
-    "id": "aca1b264d5435dad",
-    "code": "202612173958281811",
-    "title": "美国上周EIA天然气库存减少550亿立方英尺 预期减少420亿立方英尺",
-    "summary": "美国上周EIA天然气库存减少550亿立方英尺，预期减少420亿立方英尺，前值减少230亿立方英尺。",
-    "content": "美国上周EIA天然气库存减少550亿立方英尺，预期减少420亿立方英尺，前值减少230亿立方英尺。",
-    "full_content": "美国上周EIA天然气库存减少550亿立方英尺，预期减少420亿立方英尺，前值减少230亿立方英尺。",
-    "sort_time": "1797521433081811",
-    "showTime": "2026-12-17 23:30:33",
-    "time": "2026-12-17 23:30:33",
-    "publish_time": "2026-12-17 23:30:33",
-    "raw_data": {
-      "code": "202612173958281811",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797521433081811",
-      "share": 0,
-      "showTime": "2026-12-17 23:30:33",
-      "stockList": [
-        "90.BK1028",
-        "90.BK0427"
-      ],
-      "summary": "美国上周EIA天然气库存减少550亿立方英尺，预期减少420亿立方英尺，前值减少230亿立方英尺。",
-      "title": "美国上周EIA天然气库存减少550亿立方英尺 预期减少420亿立方英尺",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958281811.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK1028",
-      "90.BK0427"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 0,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C507",
-          "name": "天然气",
-          "matched_keyword": "天然气"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C507"
-      ]
-    }
-  },
-  {
-    "id": "af60eb0d7be941d5",
-    "code": "202612173958281790",
-    "title": "俄罗斯国防部长别洛乌索夫表示：2026年国防部总支出占GDP的8%",
-    "summary": "俄罗斯国防部长别洛乌索夫表示，2026年国防部总支出占GDP的8%。",
-    "content": "俄罗斯国防部长别洛乌索夫表示，2026年国防部总支出占GDP的8%。",
-    "full_content": "俄罗斯国防部长别洛乌索夫表示，2026年国防部总支出占GDP的8%。",
-    "sort_time": "1797521368081790",
-    "showTime": "2026-12-17 23:29:28",
-    "time": "2026-12-17 23:29:28",
-    "publish_time": "2026-12-17 23:29:28",
-    "raw_data": {
-      "code": "202612173958281790",
-      "image": [],
-      "pinglun_Num": 1,
-      "realSort": "1797521368081790",
-      "share": 0,
-      "showTime": "2026-12-17 23:29:28",
-      "stockList": [],
-      "summary": "俄罗斯国防部长别洛乌索夫表示，2026年国防部总支出占GDP的8%。",
-      "title": "俄罗斯国防部长别洛乌索夫表示：2026年国防部总支出占GDP的8%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958281790.html",
-    "category": "宏观",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 1,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C201",
-          "name": "军工",
-          "matched_keyword": "国防"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C201"
-      ]
-    }
-  },
-  {
-    "id": "959b41a702cbb730",
-    "code": "202612173958279880",
-    "title": "克利夫兰联储行长称2027年还需要“几次”加息 降通胀是首要任务",
-    "summary": "【克利夫兰联储行长称2027年还需要“几次”加息 降通胀是首要任务】克利夫兰联储行长哈马克表示，她预计决策者明年需要再加息数次，以遏制持续高企的通胀。哈马克周四在领英上发帖称：“降低通胀是我的首要任务。根据我目前看到的情况，我预计委员会2027年需要再加息数次，以及时实现我们的目标。”哈马克此前一直警告物价压力长期居高不下可能导致家庭和企业形成“通胀心态”，使决策者更难实现2%的通胀目标。她周四表示，这种心态虽然现在尚未形成，但通胀每多维持一天高位，风险就会增加。",
-    "content": "【克利夫兰联储行长称2027年还需要“几次”加息 降通胀是首要任务】克利夫兰联储行长哈马克表示，她预计决策者明年需要再加息数次，以遏制持续高企的通胀。哈马克周四在领英上发帖称：“降低通胀是我的首要任务。根据我目前看到的情况，我预计委员会2027年需要再加息数次，以及时实现我们的目标。”哈马克此前一直警告物价压力长期居高不下可能导致家庭和企业形成“通胀心态”，使决策者更难实现2%的通胀目标。她周四表示，这种心态虽然现在尚未形成，但通胀每多维持一天高位，风险就会增加。",
-    "full_content": "【克利夫兰联储行长称2027年还需要“几次”加息 降通胀是首要任务】克利夫兰联储行长哈马克表示，她预计决策者明年需要再加息数次，以遏制持续高企的通胀。哈马克周四在领英上发帖称：“降低通胀是我的首要任务。根据我目前看到的情况，我预计委员会2027年需要再加息数次，以及时实现我们的目标。”哈马克此前一直警告物价压力长期居高不下可能导致家庭和企业形成“通胀心态”，使决策者更难实现2%的通胀目标。她周四表示，这种心态虽然现在尚未形成，但通胀每多维持一天高位，风险就会增加。",
-    "sort_time": "1797521054079880",
-    "showTime": "2026-12-17 23:24:14",
-    "time": "2026-12-17 23:24:14",
-    "publish_time": "2026-12-17 23:24:14",
-    "raw_data": {
-      "code": "202612173958279880",
-      "image": [],
-      "pinglun_Num": 8,
-      "realSort": "1797521054079880",
-      "share": 0,
-      "showTime": "2026-12-17 23:24:14",
-      "stockList": [],
-      "summary": "【克利夫兰联储行长称2027年还需要“几次”加息 降通胀是首要任务】克利夫兰联储行长哈马克表示，她预计决策者明年需要再加息数次，以遏制持续高企的通胀。哈马克周四在领英上发帖称：“降低通胀是我的首要任务。根据我目前看到的情况，我预计委员会2027年需要再加息数次，以及时实现我们的目标。”哈马克此前一直警告物价压力长期居高不下可能导致家庭和企业形成“通胀心态”，使决策者更难实现2%的通胀目标。她周四表示，这种心态虽然现在尚未形成，但通胀每多维持一天高位，风险就会增加。",
-      "title": "克利夫兰联储行长称2027年还需要“几次”加息 降通胀是首要任务",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958279880.html",
-    "category": "宏观",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 8,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "09b5a7cb2917a962",
-    "code": "202612173958277295",
-    "title": "两位行业消息人士表示：俄罗斯12月的原油加工量仍处于后苏联时期的最低水平 仅相当于其名义炼油能力的一半",
-    "summary": "两位行业消息人士表示，俄罗斯12月的原油加工量仍处于后苏联时期的最低水平，仅相当于其名义炼油能力的一半。",
-    "content": "两位行业消息人士表示，俄罗斯12月的原油加工量仍处于后苏联时期的最低水平，仅相当于其名义炼油能力的一半。",
-    "full_content": "两位行业消息人士表示，俄罗斯12月的原油加工量仍处于后苏联时期的最低水平，仅相当于其名义炼油能力的一半。",
-    "sort_time": "1797520652077295",
-    "showTime": "2026-12-17 23:17:32",
-    "time": "2026-12-17 23:17:32",
-    "publish_time": "2026-12-17 23:17:32",
-    "raw_data": {
-      "code": "202612173958277295",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797520652077295",
-      "share": 0,
-      "showTime": "2026-12-17 23:17:32",
-      "stockList": [],
-      "summary": "两位行业消息人士表示，俄罗斯12月的原油加工量仍处于后苏联时期的最低水平，仅相当于其名义炼油能力的一半。",
-      "title": "两位行业消息人士表示：俄罗斯12月的原油加工量仍处于后苏联时期的最低水平 仅相当于其名义炼油能力的一半",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958277295.html",
-    "category": "期货",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 0,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C506",
-          "name": "石油",
-          "matched_keyword": "原油"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C506"
-      ]
-    }
-  },
-  {
-    "id": "54637ac5263e80cc",
-    "code": "202612173958274628",
-    "title": "美国净国际移民转为负值 为72年来首次",
-    "summary": "美国净国际移民转为负值，为72年来首次。",
-    "content": "美国净国际移民转为负值，为72年来首次。",
-    "full_content": "美国净国际移民转为负值，为72年来首次。",
-    "sort_time": "1797520299074628",
-    "showTime": "2026-12-17 23:11:39",
-    "time": "2026-12-17 23:11:39",
-    "publish_time": "2026-12-17 23:11:39",
-    "raw_data": {
-      "code": "202612173958274628",
-      "image": [],
-      "pinglun_Num": 3,
-      "realSort": "1797520299074628",
-      "share": 1,
-      "showTime": "2026-12-17 23:11:39",
-      "stockList": [],
-      "summary": "美国净国际移民转为负值，为72年来首次。",
-      "title": "美国净国际移民转为负值 为72年来首次",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958274628.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 3,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "3328d4a5d65052da",
-    "code": "202612173958272097",
-    "title": "美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%",
-    "summary": "【美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%】美股涨幅扩大，科技股全线上涨，芯片股涨幅扩大，费城半导体指数涨6%，ARM涨超10%，英伟达涨超8%，AMD、英特尔、拉姆研究涨超7%，博通涨超5%；存储板块方面，希捷科技涨超8%，西部数据涨超7%，海力士、闪迪涨超3%。光通信和AI云服务公司走强，Lumentum、Coherent、迈威尔科技涨超6%；NEBIUS、IREN涨超11%，CoreWeave涨超9%。",
-    "content": "【美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%】美股涨幅扩大，科技股全线上涨，芯片股涨幅扩大，费城半导体指数涨6%，ARM涨超10%，英伟达涨超8%，AMD、英特尔、拉姆研究涨超7%，博通涨超5%；存储板块方面，希捷科技涨超8%，西部数据涨超7%，海力士、闪迪涨超3%。光通信和AI云服务公司走强，Lumentum、Coherent、迈威尔科技涨超6%；NEBIUS、IREN涨超11%，CoreWeave涨超9%。",
-    "full_content": "【美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%】美股涨幅扩大，科技股全线上涨，芯片股涨幅扩大，费城半导体指数涨6%，ARM涨超10%，英伟达涨超8%，AMD、英特尔、拉姆研究涨超7%，博通涨超5%；存储板块方面，希捷科技涨超8%，西部数据涨超7%，海力士、闪迪涨超3%。光通信和AI云服务公司走强，Lumentum、Coherent、迈威尔科技涨超6%；NEBIUS、IREN涨超11%，CoreWeave涨超9%。",
-    "sort_time": "1797520135072097",
-    "showTime": "2026-12-17 23:08:55",
-    "time": "2026-12-17 23:08:55",
-    "publish_time": "2026-12-17 23:08:55",
-    "raw_data": {
-      "code": "202612173958272097",
-      "image": [],
-      "pinglun_Num": 16,
-      "realSort": "1797520135072097",
-      "share": 15,
-      "showTime": "2026-12-17 23:08:55",
-      "stockList": [
-        "105.NVDA",
-        "90.BK1161"
-      ],
-      "summary": "【美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%】美股涨幅扩大，科技股全线上涨，芯片股涨幅扩大，费城半导体指数涨6%，ARM涨超10%，英伟达涨超8%，AMD、英特尔、拉姆研究涨超7%，博通涨超5%；存储板块方面，希捷科技涨超8%，西部数据涨超7%，海力士、闪迪涨超3%。光通信和AI云服务公司走强，Lumentum、Coherent、迈威尔科技涨超6%；NEBIUS、IREN涨超11%，CoreWeave涨超9%。",
-      "title": "美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958272097.html",
-    "category": "行业",
-    "importance": 6,
-    "sentiment": "bullish",
-    "related_stocks": [
-      "105.NVDA",
-      "90.BK1161"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 16,
-    "share_count": 15,
-    "tags": {
-      "industries": [
-        {
-          "id": "I010101",
-          "name": "半导体",
-          "level1": "制造业",
-          "level2": "计算机、通信和其他电子设备制造业",
-          "matched_keyword": "芯片"
-        },
-        {
-          "id": "I010103",
-          "name": "消费电子",
-          "level1": "制造业",
-          "level2": "计算机、通信和其他电子设备制造业",
-          "matched_keyword": "AR"
-        }
-      ],
-      "concepts": [
-        {
-          "id": "C001",
-          "name": "人工智能",
-          "matched_keyword": "AI"
-        },
-        {
-          "id": "C002",
-          "name": "芯片",
-          "matched_keyword": "半导体"
-        },
-        {
-          "id": "C004",
-          "name": "5G",
-          "matched_keyword": "光通信"
-        },
-        {
-          "id": "C005",
-          "name": "云计算",
-          "matched_keyword": "云服务"
-        },
-        {
-          "id": "C009",
-          "name": "元宇宙",
-          "matched_keyword": "AR"
-        }
-      ],
-      "industry_ids": [
-        "I010101",
-        "I010103"
-      ],
-      "concept_ids": [
-        "C001",
-        "C002",
-        "C004",
-        "C005",
-        "C009"
-      ]
-    }
-  },
-  {
-    "id": "b00d17bc1d8d9e40",
-    "code": "202612173958268719",
-    "title": "恐慌指数VIX跌至一周低点 报21.40",
-    "summary": "恐慌指数VIX跌至一周低点，报21.40。",
-    "content": "恐慌指数VIX跌至一周低点，报21.40。",
-    "full_content": "恐慌指数VIX跌至一周低点，报21.40。",
-    "sort_time": "1797519872068719",
-    "showTime": "2026-12-17 23:04:32",
-    "time": "2026-12-17 23:04:32",
-    "publish_time": "2026-12-17 23:04:32",
-    "raw_data": {
-      "code": "202612173958268719",
-      "image": [],
-      "pinglun_Num": 5,
-      "realSort": "1797519872068719",
-      "share": 3,
-      "showTime": "2026-12-17 23:04:32",
-      "stockList": [],
-      "summary": "恐慌指数VIX跌至一周低点，报21.40。",
-      "title": "恐慌指数VIX跌至一周低点 报21.40",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958268719.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 5,
-    "share_count": 3,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "6abf84f96b9e95e8",
-    "code": "202612173958267866",
-    "title": "美国11月成屋签约销售指数月率为-0.6% 预期-0.1%",
-    "summary": "美国11月成屋签约销售指数月率为-0.6%，预期-0.1%，前值由-4.70%修正为-4.5%。",
-    "content": "美国11月成屋签约销售指数月率为-0.6%，预期-0.1%，前值由-4.70%修正为-4.5%。",
-    "full_content": "美国11月成屋签约销售指数月率为-0.6%，预期-0.1%，前值由-4.70%修正为-4.5%。",
-    "sort_time": "1797519659067866",
-    "showTime": "2026-12-17 23:00:59",
-    "time": "2026-12-17 23:00:59",
-    "publish_time": "2026-12-17 23:00:59",
-    "raw_data": {
-      "code": "202612173958267866",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797519659067866",
-      "share": 0,
-      "showTime": "2026-12-17 23:00:59",
-      "stockList": [],
-      "summary": "美国11月成屋签约销售指数月率为-0.6%，预期-0.1%，前值由-4.70%修正为-4.5%。",
-      "title": "美国11月成屋签约销售指数月率为-0.6% 预期-0.1%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958267866.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 0,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "bd237433f377f808",
-    "code": "202612173958236318",
-    "title": "两部门维持皖豫鄂湘国家低温雨雪冰冻灾害四级应急响应",
-    "summary": "【两部门维持皖豫鄂湘国家低温雨雪冰冻灾害四级应急响应】12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。按照国家防灾减灾救灾委员会副主任、应急管理部部长张成中安排，综合研判新一轮大范围雨雪冰冻天气形势，调度部署防范应对工作。",
-    "content": "【两部门维持皖豫鄂湘国家低温雨雪冰冻灾害四级应急响应】12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。按照国家防灾减灾救灾委员会副主任、应急管理部部长张成中安排，综合研判新一轮大范围雨雪冰冻天气形势，调度部署防范应对工作。",
-    "full_content": "【两部门维持皖豫鄂湘国家低温雨雪冰冻灾害四级应急响应】12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。按照国家防灾减灾救灾委员会副主任、应急管理部部长张成中安排，综合研判新一轮大范围雨雪冰冻天气形势，调度部署防范应对工作。",
-    "sort_time": "1797519353036318",
-    "showTime": "2026-12-17 22:55:53",
-    "time": "2026-12-17 22:55:53",
-    "publish_time": "2026-12-17 22:55:53",
-    "raw_data": {
-      "code": "202612173958236318",
-      "image": [],
-      "pinglun_Num": 6,
-      "realSort": "1797519353036318",
-      "share": 2,
-      "showTime": "2026-12-17 22:55:53",
-      "stockList": [],
-      "summary": "【两部门维持皖豫鄂湘国家低温雨雪冰冻灾害四级应急响应】12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。按照国家防灾减灾救灾委员会副主任、应急管理部部长张成中安排，综合研判新一轮大范围雨雪冰冻天气形势，调度部署防范应对工作。",
-      "title": "两部门维持皖豫鄂湘国家低温雨雪冰冻灾害四级应急响应",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958236318.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 6,
-    "share_count": 2,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "f30b42b54190b4d3",
-    "code": "202612173958256454",
-    "title": "Moderna涨幅收窄至10% 该公司在盘前交易时段一度大涨40%",
-    "summary": "Moderna涨幅收窄至10%，该公司在盘前交易时段一度大涨40%。",
-    "content": "Moderna涨幅收窄至10%，该公司在盘前交易时段一度大涨40%。",
-    "full_content": "Moderna涨幅收窄至10%，该公司在盘前交易时段一度大涨40%。",
-    "sort_time": "1797518598056454",
-    "showTime": "2026-12-17 22:43:18",
-    "time": "2026-12-17 22:43:18",
-    "publish_time": "2026-12-17 22:43:18",
-    "raw_data": {
-      "code": "202612173958256454",
-      "image": [],
-      "pinglun_Num": 4,
-      "realSort": "1797518598056454",
-      "share": 6,
-      "showTime": "2026-12-17 22:43:18",
-      "stockList": [
-        "105.MRNA"
-      ],
-      "summary": "Moderna涨幅收窄至10%，该公司在盘前交易时段一度大涨40%。",
-      "title": "Moderna涨幅收窄至10% 该公司在盘前交易时段一度大涨40%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958256454.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "105.MRNA"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 4,
-    "share_count": 6,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "148571bfebd8236f",
-    "code": "202612173958250554",
-    "title": "英伟达盘初涨幅扩大至8.3% 总市值约3.22万亿美元",
-    "summary": "英伟达盘初涨幅扩大至8.3%，总市值约3.22万亿美元。",
-    "content": "英伟达盘初涨幅扩大至8.3%，总市值约3.22万亿美元。",
-    "full_content": "英伟达盘初涨幅扩大至8.3%，总市值约3.22万亿美元。",
-    "sort_time": "1797518266050554",
-    "showTime": "2026-12-17 22:37:46",
-    "time": "2026-12-17 22:37:46",
-    "publish_time": "2026-12-17 22:37:46",
-    "raw_data": {
-      "code": "202612173958250554",
-      "image": [],
-      "pinglun_Num": 6,
-      "realSort": "1797518266050554",
-      "share": 10,
-      "showTime": "2026-12-17 22:37:46",
-      "stockList": [
-        "105.NVDA",
-        "90.BK1161"
-      ],
-      "summary": "英伟达盘初涨幅扩大至8.3%，总市值约3.22万亿美元。",
-      "title": "英伟达盘初涨幅扩大至8.3% 总市值约3.22万亿美元",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958250554.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "105.NVDA",
-      "90.BK1161"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 6,
-    "share_count": 10,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "4f3ea1262f3255a7",
-    "code": "202612173958249155",
-    "title": "美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求",
-    "summary": "【美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求】美国11月新屋开工数量下降，建筑许可数量降至2020年以来最低，显示在抵押贷款利率高企和需求疲软的背景下，住宅建筑商继续放缓建设步伐。美国联邦政府周四公布的数据显示，11月新屋开工数量下降7.1%，折年率为119万套，为过去五个月中第四次下降。单户型住宅开工数量下降6.5%，折年率为78.6万套，创2020年以来最低水平。多户型住宅开工数量下降8.2%。",
-    "content": "【美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求】美国11月新屋开工数量下降，建筑许可数量降至2020年以来最低，显示在抵押贷款利率高企和需求疲软的背景下，住宅建筑商继续放缓建设步伐。美国联邦政府周四公布的数据显示，11月新屋开工数量下降7.1%，折年率为119万套，为过去五个月中第四次下降。单户型住宅开工数量下降6.5%，折年率为78.6万套，创2020年以来最低水平。多户型住宅开工数量下降8.2%。",
-    "full_content": "【美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求】美国11月新屋开工数量下降，建筑许可数量降至2020年以来最低，显示在抵押贷款利率高企和需求疲软的背景下，住宅建筑商继续放缓建设步伐。美国联邦政府周四公布的数据显示，11月新屋开工数量下降7.1%，折年率为119万套，为过去五个月中第四次下降。单户型住宅开工数量下降6.5%，折年率为78.6万套，创2020年以来最低水平。多户型住宅开工数量下降8.2%。",
-    "sort_time": "1797518064049155",
-    "showTime": "2026-12-17 22:34:24",
-    "time": "2026-12-17 22:34:24",
-    "publish_time": "2026-12-17 22:34:24",
-    "raw_data": {
-      "code": "202612173958249155",
-      "image": [],
-      "pinglun_Num": 4,
-      "realSort": "1797518064049155",
-      "share": 2,
-      "showTime": "2026-12-17 22:34:24",
-      "stockList": [],
-      "summary": "【美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求】美国11月新屋开工数量下降，建筑许可数量降至2020年以来最低，显示在抵押贷款利率高企和需求疲软的背景下，住宅建筑商继续放缓建设步伐。美国联邦政府周四公布的数据显示，11月新屋开工数量下降7.1%，折年率为119万套，为过去五个月中第四次下降。单户型住宅开工数量下降6.5%，折年率为78.6万套，创2020年以来最低水平。多户型住宅开工数量下降8.2%。",
-      "title": "美国新屋开工和建筑许可双双下降 高抵押贷款利率抑制需求",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958249155.html",
-    "category": "宏观",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 4,
-    "share_count": 2,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "d0793b173218c238",
-    "code": "202612173958249441",
-    "title": "美股AI云计算公司走强 NEBIUS涨超11%",
-    "summary": "美股AI云计算公司走强，NEBIUS涨超11%，IREN涨超10%，CoreWeave涨超9%，甲骨文涨超4%。",
-    "content": "美股AI云计算公司走强，NEBIUS涨超11%，IREN涨超10%，CoreWeave涨超9%，甲骨文涨超4%。",
-    "full_content": "美股AI云计算公司走强，NEBIUS涨超11%，IREN涨超10%，CoreWeave涨超9%，甲骨文涨超4%。",
-    "sort_time": "1797518021049441",
-    "showTime": "2026-12-17 22:33:41",
-    "time": "2026-12-17 22:33:41",
-    "publish_time": "2026-12-17 22:33:41",
-    "raw_data": {
-      "code": "202612173958249441",
-      "image": [],
-      "pinglun_Num": 4,
-      "realSort": "1797518021049441",
-      "share": 1,
-      "showTime": "2026-12-17 22:33:41",
-      "stockList": [],
-      "summary": "美股AI云计算公司走强，NEBIUS涨超11%，IREN涨超10%，CoreWeave涨超9%，甲骨文涨超4%。",
-      "title": "美股AI云计算公司走强 NEBIUS涨超11%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958249441.html",
-    "category": "科技",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 4,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C001",
-          "name": "人工智能",
-          "matched_keyword": "AI"
-        },
-        {
-          "id": "C005",
-          "name": "云计算",
-          "matched_keyword": "云计算"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C001",
-        "C005"
-      ]
-    }
-  },
-  {
-    "id": "10d034b22be1e0d4",
-    "code": "202612173958249059",
-    "title": "美股光通信板块走强 Applied Optoelectronics涨超5%",
-    "summary": "美股光通信板块走强，Applied Optoelectronics涨超5%，Ciena科技、Coherent、Lumentum、迈威尔科技涨超4%。",
-    "content": "美股光通信板块走强，Applied Optoelectronics涨超5%，Ciena科技、Coherent、Lumentum、迈威尔科技涨超4%。",
-    "full_content": "美股光通信板块走强，Applied Optoelectronics涨超5%，Ciena科技、Coherent、Lumentum、迈威尔科技涨超4%。",
-    "sort_time": "1797517977049059",
-    "showTime": "2026-12-17 22:32:57",
-    "time": "2026-12-17 22:32:57",
-    "publish_time": "2026-12-17 22:32:57",
-    "raw_data": {
-      "code": "202612173958249059",
-      "image": [],
-      "pinglun_Num": 4,
-      "realSort": "1797517977049059",
-      "share": 1,
-      "showTime": "2026-12-17 22:32:57",
-      "stockList": [
-        "105.AAOI",
-        "106.CIEN"
-      ],
-      "summary": "美股光通信板块走强，Applied Optoelectronics涨超5%，Ciena科技、Coherent、Lumentum、迈威尔科技涨超4%。",
-      "title": "美股光通信板块走强 Applied Optoelectronics涨超5%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958249059.html",
-    "category": "行业",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "105.AAOI",
-      "106.CIEN"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 4,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C004",
-          "name": "5G",
-          "matched_keyword": "光通信"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C004"
-      ]
-    }
-  },
-  {
-    "id": "f88c9401cab7c8ab",
-    "code": "202612173958244240",
-    "title": "美股纳指高开1.8% 英伟达大涨超6%",
-    "summary": "【美股纳指高开1.8% 英伟达大涨超6%】美股三大指数集体高开，道琼斯指数涨0.51%，标普500指数涨1.30%，纳斯达克综合指数涨1.84%。芯片股走强，费城半导体指数涨4.4%，ARM涨超7%，英伟达涨超6%，希捷科技涨超5%，拉姆研究、应用材料、闪迪、西部数据涨超4%，台积电、AMD、阿斯麦涨超3%。Wolfspeed涨超29%，公司与美光宣布一项总额6亿美元的战略合作。Moderna涨超18%，其与默克合作公布的膀胱癌疫苗中期试验数据展现积极前景。美股“科技七巨头”多数上涨，苹果股价下跌0.21%，谷歌-C股价上涨2.08%，微软股价上涨2.53%，亚马逊股价上涨1.68%，Meta股价上涨1.85%，特斯拉股价上涨2.49%。",
-    "content": "【美股纳指高开1.8% 英伟达大涨超6%】美股三大指数集体高开，道琼斯指数涨0.51%，标普500指数涨1.30%，纳斯达克综合指数涨1.84%。芯片股走强，费城半导体指数涨4.4%，ARM涨超7%，英伟达涨超6%，希捷科技涨超5%，拉姆研究、应用材料、闪迪、西部数据涨超4%，台积电、AMD、阿斯麦涨超3%。Wolfspeed涨超29%，公司与美光宣布一项总额6亿美元的战略合作。Moderna涨超18%，其与默克合作公布的膀胱癌疫苗中期试验数据展现积极前景。美股“科技七巨头”多数上涨，苹果股价下跌0.21%，谷歌-C股价上涨2.08%，微软股价上涨2.53%，亚马逊股价上涨1.68%，Meta股价上涨1.85%，特斯拉股价上涨2.49%。",
-    "full_content": "【美股纳指高开1.8% 英伟达大涨超6%】美股三大指数集体高开，道琼斯指数涨0.51%，标普500指数涨1.30%，纳斯达克综合指数涨1.84%。芯片股走强，费城半导体指数涨4.4%，ARM涨超7%，英伟达涨超6%，希捷科技涨超5%，拉姆研究、应用材料、闪迪、西部数据涨超4%，台积电、AMD、阿斯麦涨超3%。Wolfspeed涨超29%，公司与美光宣布一项总额6亿美元的战略合作。Moderna涨超18%，其与默克合作公布的膀胱癌疫苗中期试验数据展现积极前景。美股“科技七巨头”多数上涨，苹果股价下跌0.21%，谷歌-C股价上涨2.08%，微软股价上涨2.53%，亚马逊股价上涨1.68%，Meta股价上涨1.85%，特斯拉股价上涨2.49%。",
-    "sort_time": "1797517871044240",
-    "showTime": "2026-12-17 22:31:11",
-    "time": "2026-12-17 22:31:11",
-    "publish_time": "2026-12-17 22:31:11",
-    "raw_data": {
-      "code": "202612173958244240",
-      "image": [],
-      "pinglun_Num": 23,
-      "realSort": "1797517871044240",
-      "share": 38,
-      "showTime": "2026-12-17 22:31:11",
-      "stockList": [],
-      "summary": "【美股纳指高开1.8% 英伟达大涨超6%】美股三大指数集体高开，道琼斯指数涨0.51%，标普500指数涨1.30%，纳斯达克综合指数涨1.84%。芯片股走强，费城半导体指数涨4.4%，ARM涨超7%，英伟达涨超6%，希捷科技涨超5%，拉姆研究、应用材料、闪迪、西部数据涨超4%，台积电、AMD、阿斯麦涨超3%。Wolfspeed涨超29%，公司与美光宣布一项总额6亿美元的战略合作。Moderna涨超18%，其与默克合作公布的膀胱癌疫苗中期试验数据展现积极前景。美股“科技七巨头”多数上涨，苹果股价下跌0.21%，谷歌-C股价上涨2.08%，微软股价上涨2.53%，亚马逊股价上涨1.68%，Meta股价上涨1.85%，特斯拉股价上涨2.49%。",
-      "title": "美股纳指高开1.8% 英伟达大涨超6%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958244240.html",
-    "category": "股市",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 23,
-    "share_count": 38,
-    "tags": {
-      "industries": [
-        {
-          "id": "I010101",
-          "name": "半导体",
-          "level1": "制造业",
-          "level2": "计算机、通信和其他电子设备制造业",
-          "matched_keyword": "芯片"
-        },
-        {
-          "id": "I010103",
-          "name": "消费电子",
-          "level1": "制造业",
-          "level2": "计算机、通信和其他电子设备制造业",
-          "matched_keyword": "AR"
-        },
-        {
-          "id": "I010402",
-          "name": "生物制品",
-          "level1": "制造业",
-          "level2": "医药制造业",
-          "matched_keyword": "疫苗"
-        }
-      ],
-      "concepts": [
-        {
-          "id": "C002",
-          "name": "芯片",
-          "matched_keyword": "半导体"
-        },
-        {
-          "id": "C009",
-          "name": "元宇宙",
-          "matched_keyword": "AR"
-        },
-        {
-          "id": "C305",
-          "name": "疫苗",
-          "matched_keyword": "疫苗"
-        },
-        {
-          "id": "C805",
-          "name": "特斯拉",
-          "matched_keyword": "特斯拉"
-        },
-        {
-          "id": "C807",
-          "name": "苹果概念",
-          "matched_keyword": "苹果"
-        }
-      ],
-      "industry_ids": [
-        "I010101",
-        "I010103",
-        "I010402"
-      ],
-      "concept_ids": [
-        "C002",
-        "C009",
-        "C305",
-        "C805",
-        "C807"
-      ]
-    }
-  },
-  {
-    "id": "aef478c1fae09d0d",
-    "code": "202612173958239171",
-    "title": "OpenAI设备发布会推迟至明年3月或4月",
-    "summary": "【OpenAI设备发布会推迟至明年3月或4月】据报道，OpenAI首款AI硬件设备的发布时间已从明年2月推迟到最早明年3月或4月。",
-    "content": "【OpenAI设备发布会推迟至明年3月或4月】据报道，OpenAI首款AI硬件设备的发布时间已从明年2月推迟到最早明年3月或4月。",
-    "full_content": "【OpenAI设备发布会推迟至明年3月或4月】据报道，OpenAI首款AI硬件设备的发布时间已从明年2月推迟到最早明年3月或4月。",
-    "sort_time": "1797517613039171",
-    "showTime": "2026-12-17 22:26:53",
-    "time": "2026-12-17 22:26:53",
-    "publish_time": "2026-12-17 22:26:53",
-    "raw_data": {
-      "code": "202612173958239171",
-      "image": [],
-      "pinglun_Num": 3,
-      "realSort": "1797517613039171",
-      "share": 3,
-      "showTime": "2026-12-17 22:26:53",
-      "stockList": [],
-      "summary": "【OpenAI设备发布会推迟至明年3月或4月】据报道，OpenAI首款AI硬件设备的发布时间已从明年2月推迟到最早明年3月或4月。",
-      "title": "OpenAI设备发布会推迟至明年3月或4月",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958239171.html",
-    "category": "科技",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 3,
-    "share_count": 3,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C001",
-          "name": "人工智能",
-          "matched_keyword": "AI"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C001"
-      ]
-    }
-  },
-  {
-    "id": "08bca2ace996a9be",
-    "code": "202612173958237439",
-    "title": "美光与Wolfspeed宣布一项总额6亿美元的战略合作",
-    "summary": "【美光与Wolfspeed宣布一项总额6亿美元的战略合作】美光与Wolfspeed宣布一项总额6亿美元的战略合作，包含2亿美元股权投资，旨在推进下一代半导体技术并加速面向AI数据中心的创新。",
-    "content": "【美光与Wolfspeed宣布一项总额6亿美元的战略合作】美光与Wolfspeed宣布一项总额6亿美元的战略合作，包含2亿美元股权投资，旨在推进下一代半导体技术并加速面向AI数据中心的创新。",
-    "full_content": "【美光与Wolfspeed宣布一项总额6亿美元的战略合作】美光与Wolfspeed宣布一项总额6亿美元的战略合作，包含2亿美元股权投资，旨在推进下一代半导体技术并加速面向AI数据中心的创新。",
-    "sort_time": "1797517431037439",
-    "showTime": "2026-12-17 22:23:51",
-    "time": "2026-12-17 22:23:51",
-    "publish_time": "2026-12-17 22:23:51",
-    "raw_data": {
-      "code": "202612173958237439",
-      "image": [],
-      "pinglun_Num": 1,
-      "realSort": "1797517431037439",
-      "share": 15,
-      "showTime": "2026-12-17 22:23:51",
-      "stockList": [
-        "105.MU",
-        "106.WOLF"
-      ],
-      "summary": "【美光与Wolfspeed宣布一项总额6亿美元的战略合作】美光与Wolfspeed宣布一项总额6亿美元的战略合作，包含2亿美元股权投资，旨在推进下一代半导体技术并加速面向AI数据中心的创新。",
-      "title": "美光与Wolfspeed宣布一项总额6亿美元的战略合作",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958237439.html",
-    "category": "科技",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "105.MU",
-      "106.WOLF"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 1,
-    "share_count": 15,
-    "tags": {
-      "industries": [
-        {
-          "id": "I010101",
-          "name": "半导体",
-          "level1": "制造业",
-          "level2": "计算机、通信和其他电子设备制造业",
-          "matched_keyword": "半导体"
-        }
-      ],
-      "concepts": [
-        {
-          "id": "C001",
-          "name": "人工智能",
-          "matched_keyword": "AI"
-        },
-        {
-          "id": "C002",
-          "name": "芯片",
-          "matched_keyword": "半导体"
-        },
-        {
-          "id": "C006",
-          "name": "大数据",
-          "matched_keyword": "数据中心"
-        }
-      ],
-      "industry_ids": [
-        "I010101"
-      ],
-      "concept_ids": [
-        "C001",
-        "C002",
-        "C006"
-      ]
-    }
-  },
-  {
-    "id": "82687232529b8c29",
-    "code": "202612173958235467",
-    "title": "美光计划在纽约州投资250亿美元",
-    "summary": "【美光计划在纽约州投资250亿美元】美光计划在纽约州投资250亿美元，用于建设高带宽内存（HBM）生产基地。",
-    "content": "【美光计划在纽约州投资250亿美元】美光计划在纽约州投资250亿美元，用于建设高带宽内存（HBM）生产基地。",
-    "full_content": "【美光计划在纽约州投资250亿美元】美光计划在纽约州投资250亿美元，用于建设高带宽内存（HBM）生产基地。",
-    "sort_time": "1797517339035467",
-    "showTime": "2026-12-17 22:22:19",
-    "time": "2026-12-17 22:22:19",
-    "publish_time": "2026-12-17 22:22:19",
-    "raw_data": {
-      "code": "202612173958235467",
-      "image": [],
-      "pinglun_Num": 7,
-      "realSort": "1797517339035467",
-      "share": 5,
-      "showTime": "2026-12-17 22:22:19",
-      "stockList": [
-        "105.MU"
-      ],
-      "summary": "【美光计划在纽约州投资250亿美元】美光计划在纽约州投资250亿美元，用于建设高带宽内存（HBM）生产基地。",
-      "title": "美光计划在纽约州投资250亿美元",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958235467.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "105.MU"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 7,
-    "share_count": 5,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "6b1cee773fbcc75d",
-    "code": "202612173958231815",
-    "title": "芝加哥联储行长称加息步伐取决于通胀降温速度",
-    "summary": "【芝加哥联储行长称加息步伐取决于通胀降温速度】芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”",
-    "content": "【芝加哥联储行长称加息步伐取决于通胀降温速度】芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”",
-    "full_content": "【芝加哥联储行长称加息步伐取决于通胀降温速度】芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”",
-    "sort_time": "1797517066031815",
-    "showTime": "2026-12-17 22:17:46",
-    "time": "2026-12-17 22:17:46",
-    "publish_time": "2026-12-17 22:17:46",
-    "raw_data": {
-      "code": "202612173958231815",
-      "image": [],
-      "pinglun_Num": 4,
-      "realSort": "1797517066031815",
-      "share": 1,
-      "showTime": "2026-12-17 22:17:46",
-      "stockList": [
-        "90.BK0800"
-      ],
-      "summary": "【芝加哥联储行长称加息步伐取决于通胀降温速度】芝加哥联储行长古尔斯比表示，未来的利率调整将取决于通胀能否向美联储目标回落。古尔斯比周四表示：“在我看来，利率路径将有多陡峭，取决于我们能否重回通胀迈向2%的轨道。”",
-      "title": "芝加哥联储行长称加息步伐取决于通胀降温速度",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958231815.html",
-    "category": "宏观",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK0800"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 4,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "e8feef75a766f1f4",
-    "code": "202612173958231551",
-    "title": "Wolfspeed美股盘前飙升逾34%",
-    "summary": "【Wolfspeed美股盘前飙升逾34%】全球碳化硅厂商Wolfspeed美股盘前飙升逾34%。",
-    "content": "【Wolfspeed美股盘前飙升逾34%】全球碳化硅厂商Wolfspeed美股盘前飙升逾34%。",
-    "full_content": "【Wolfspeed美股盘前飙升逾34%】全球碳化硅厂商Wolfspeed美股盘前飙升逾34%。",
-    "sort_time": "1797517026031551",
-    "showTime": "2026-12-17 22:17:06",
-    "time": "2026-12-17 22:17:06",
-    "publish_time": "2026-12-17 22:17:06",
-    "raw_data": {
-      "code": "202612173958231551",
-      "image": [],
-      "pinglun_Num": 12,
-      "realSort": "1797517026031551",
-      "share": 17,
-      "showTime": "2026-12-17 22:17:06",
-      "stockList": [
-        "106.WOLF"
-      ],
-      "summary": "【Wolfspeed美股盘前飙升逾34%】全球碳化硅厂商Wolfspeed美股盘前飙升逾34%。",
-      "title": "Wolfspeed美股盘前飙升逾34%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958231551.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "106.WOLF"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 12,
-    "share_count": 17,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "c7d6cab016391607",
-    "code": "202612173958229279",
-    "title": "日本财务大臣片山皋月：日美在外汇问题上的承诺没有改变",
-    "summary": "日本财务大臣片山皋月表示，日美在外汇问题上的承诺没有改变。",
-    "content": "日本财务大臣片山皋月表示，日美在外汇问题上的承诺没有改变。",
-    "full_content": "日本财务大臣片山皋月表示，日美在外汇问题上的承诺没有改变。",
-    "sort_time": "1797516882029279",
-    "showTime": "2026-12-17 22:14:42",
-    "time": "2026-12-17 22:14:42",
-    "publish_time": "2026-12-17 22:14:42",
-    "raw_data": {
-      "code": "202612173958229279",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797516882029279",
-      "share": 1,
-      "showTime": "2026-12-17 22:14:42",
-      "stockList": [],
-      "summary": "日本财务大臣片山皋月表示，日美在外汇问题上的承诺没有改变。",
-      "title": "日本财务大臣片山皋月：日美在外汇问题上的承诺没有改变",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958229279.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 0,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "87467eaa6e4e2cb2",
-    "code": "202612173958229864",
-    "title": "国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元",
-    "summary": "【国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元】浙江是滑雪杖、雪盔、雪镜等冰雪运动装备的主要生产地，产品不但满足内销，还大量出口。记者了解到，以往浙江冰雪装备企业的生产具有“反季节性”特征：生产大多集中在夏季，冬季是销售旺季，但今年订单却全程排满，产线直到年底仍然很忙碌。负责人告诉记者，今年以来，企业出口欧美的滑雪装备达到220万件，其中雪盔超120万顶，为应对旺盛的海外需求，他们还新增了产线设备。",
-    "content": "【国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元】浙江是滑雪杖、雪盔、雪镜等冰雪运动装备的主要生产地，产品不但满足内销，还大量出口。记者了解到，以往浙江冰雪装备企业的生产具有“反季节性”特征：生产大多集中在夏季，冬季是销售旺季，但今年订单却全程排满，产线直到年底仍然很忙碌。负责人告诉记者，今年以来，企业出口欧美的滑雪装备达到220万件，其中雪盔超120万顶，为应对旺盛的海外需求，他们还新增了产线设备。",
-    "full_content": "【国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元】浙江是滑雪杖、雪盔、雪镜等冰雪运动装备的主要生产地，产品不但满足内销，还大量出口。记者了解到，以往浙江冰雪装备企业的生产具有“反季节性”特征：生产大多集中在夏季，冬季是销售旺季，但今年订单却全程排满，产线直到年底仍然很忙碌。负责人告诉记者，今年以来，企业出口欧美的滑雪装备达到220万件，其中雪盔超120万顶，为应对旺盛的海外需求，他们还新增了产线设备。",
-    "sort_time": "1797516868029864",
-    "showTime": "2026-12-17 22:14:28",
-    "time": "2026-12-17 22:14:28",
-    "publish_time": "2026-12-17 22:14:28",
-    "raw_data": {
-      "code": "202612173958229864",
-      "image": [],
-      "pinglun_Num": 4,
-      "realSort": "1797516868029864",
-      "share": 5,
-      "showTime": "2026-12-17 22:14:28",
-      "stockList": [],
-      "summary": "【国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元】浙江是滑雪杖、雪盔、雪镜等冰雪运动装备的主要生产地，产品不但满足内销，还大量出口。记者了解到，以往浙江冰雪装备企业的生产具有“反季节性”特征：生产大多集中在夏季，冬季是销售旺季，但今年订单却全程排满，产线直到年底仍然很忙碌。负责人告诉记者，今年以来，企业出口欧美的滑雪装备达到220万件，其中雪盔超120万顶，为应对旺盛的海外需求，他们还新增了产线设备。",
-      "title": "国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958229864.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 4,
-    "share_count": 5,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "a6d1f3a28b4600df",
-    "code": "202612173958226167",
-    "title": "欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针",
-    "summary": "【欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针】欧洲央行行长拉加德表示，欧洲央行目前应继续采取审慎稳健的政策方针。",
-    "content": "【欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针】欧洲央行行长拉加德表示，欧洲央行目前应继续采取审慎稳健的政策方针。",
-    "full_content": "【欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针】欧洲央行行长拉加德表示，欧洲央行目前应继续采取审慎稳健的政策方针。",
-    "sort_time": "1797516733026167",
-    "showTime": "2026-12-17 22:12:13",
-    "time": "2026-12-17 22:12:13",
-    "publish_time": "2026-12-17 22:12:13",
-    "raw_data": {
-      "code": "202612173958226167",
-      "image": [],
-      "pinglun_Num": 1,
-      "realSort": "1797516733026167",
-      "share": 0,
-      "showTime": "2026-12-17 22:12:13",
-      "stockList": [],
-      "summary": "【欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针】欧洲央行行长拉加德表示，欧洲央行目前应继续采取审慎稳健的政策方针。",
-      "title": "欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958226167.html",
-    "category": "宏观",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 1,
-    "share_count": 0,
-    "tags": {
-      "industries": [
-        {
-          "id": "I020101",
-          "name": "银行",
-          "level1": "金融业",
-          "level2": "货币金融服务",
-          "matched_keyword": "央行"
-        }
-      ],
-      "concepts": [
-        {
-          "id": "C402",
-          "name": "银行",
-          "matched_keyword": "央行"
-        }
-      ],
-      "industry_ids": [
-        "I020101"
-      ],
-      "concept_ids": [
-        "C402"
-      ]
-    }
-  },
-  {
-    "id": "ad6809ab2fe43529",
-    "code": "202612173958208417",
-    "title": "欧洲央行行长：资产价格急剧下跌可能构成稳定风险",
-    "summary": "【欧洲央行行长：资产价格急剧下跌可能构成稳定风险】欧洲央行行长拉加德表示，资产价格急剧下跌可能构成稳定风险。",
-    "content": "【欧洲央行行长：资产价格急剧下跌可能构成稳定风险】欧洲央行行长拉加德表示，资产价格急剧下跌可能构成稳定风险。",
-    "full_content": "【欧洲央行行长：资产价格急剧下跌可能构成稳定风险】欧洲央行行长拉加德表示，资产价格急剧下跌可能构成稳定风险。",
-    "sort_time": "1797516300008417",
-    "showTime": "2026-12-17 22:05:00",
-    "time": "2026-12-17 22:05:00",
-    "publish_time": "2026-12-17 22:05:00",
-    "raw_data": {
-      "code": "202612173958208417",
-      "image": [],
-      "pinglun_Num": 1,
-      "realSort": "1797516300008417",
-      "share": 2,
-      "showTime": "2026-12-17 22:05:00",
-      "stockList": [],
-      "summary": "【欧洲央行行长：资产价格急剧下跌可能构成稳定风险】欧洲央行行长拉加德表示，资产价格急剧下跌可能构成稳定风险。",
-      "title": "欧洲央行行长：资产价格急剧下跌可能构成稳定风险",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958208417.html",
-    "category": "宏观",
-    "importance": 5,
-    "sentiment": "bearish",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 1,
-    "share_count": 2,
-    "tags": {
-      "industries": [
-        {
-          "id": "I020101",
-          "name": "银行",
-          "level1": "金融业",
-          "level2": "货币金融服务",
-          "matched_keyword": "央行"
-        }
-      ],
-      "concepts": [
-        {
-          "id": "C402",
-          "name": "银行",
-          "matched_keyword": "央行"
-        }
-      ],
-      "industry_ids": [
-        "I020101"
-      ],
-      "concept_ids": [
-        "C402"
-      ]
-    }
-  },
-  {
-    "id": "bc178ea3b42c9fa5",
-    "code": "202612173958208378",
-    "title": "OpenAI据悉正努力控制其首款AI硬件设备的延期",
-    "summary": "【OpenAI据悉正努力控制其首款AI硬件设备的延期】OpenAI据悉正努力控制其首款AI硬件设备的延期，该设备目前预计将在2027年3月或4月推出。",
-    "content": "【OpenAI据悉正努力控制其首款AI硬件设备的延期】OpenAI据悉正努力控制其首款AI硬件设备的延期，该设备目前预计将在2027年3月或4月推出。",
-    "full_content": "【OpenAI据悉正努力控制其首款AI硬件设备的延期】OpenAI据悉正努力控制其首款AI硬件设备的延期，该设备目前预计将在2027年3月或4月推出。",
-    "sort_time": "1797516214008378",
-    "showTime": "2026-12-17 22:03:34",
-    "time": "2026-12-17 22:03:34",
-    "publish_time": "2026-12-17 22:03:34",
-    "raw_data": {
-      "code": "202612173958208378",
-      "image": [],
-      "pinglun_Num": 5,
-      "realSort": "1797516214008378",
-      "share": 1,
-      "showTime": "2026-12-17 22:03:34",
-      "stockList": [
-        "90.BK0800"
-      ],
-      "summary": "【OpenAI据悉正努力控制其首款AI硬件设备的延期】OpenAI据悉正努力控制其首款AI硬件设备的延期，该设备目前预计将在2027年3月或4月推出。",
-      "title": "OpenAI据悉正努力控制其首款AI硬件设备的延期",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958208378.html",
-    "category": "科技",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK0800"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 5,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C001",
-          "name": "人工智能",
-          "matched_keyword": "AI"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C001"
-      ]
-    }
-  },
-  {
-    "id": "ec7da1a904f62635",
-    "code": "202612173958205328",
-    "title": "美国上周申领失业救济人数降至历史低位 多州申领系统遭网络攻击",
-    "summary": "【美国上周申领失业救济人数降至历史低位 多州申领系统遭网络攻击】美国上周首次申领失业救济人数据报降至了历史低位，此前一连串网络攻击促使多个州关闭相关系统，导致部分失业民众申请和领取救济金受到影响。美国劳工部周四公布的数据显示，截至12月12日当周，首次申领失业救济人数减少1.4万人，降至18.1万，追平1960年代以来的最低水平。经济学家预期中值为19.5万。",
-    "content": "【美国上周申领失业救济人数降至历史低位 多州申领系统遭网络攻击】美国上周首次申领失业救济人数据报降至了历史低位，此前一连串网络攻击促使多个州关闭相关系统，导致部分失业民众申请和领取救济金受到影响。美国劳工部周四公布的数据显示，截至12月12日当周，首次申领失业救济人数减少1.4万人，降至18.1万，追平1960年代以来的最低水平。经济学家预期中值为19.5万。",
-    "full_content": "【美国上周申领失业救济人数降至历史低位 多州申领系统遭网络攻击】美国上周首次申领失业救济人数据报降至了历史低位，此前一连串网络攻击促使多个州关闭相关系统，导致部分失业民众申请和领取救济金受到影响。美国劳工部周四公布的数据显示，截至12月12日当周，首次申领失业救济人数减少1.4万人，降至18.1万，追平1960年代以来的最低水平。经济学家预期中值为19.5万。",
-    "sort_time": "1797516104005328",
-    "showTime": "2026-12-17 22:01:44",
-    "time": "2026-12-17 22:01:44",
-    "publish_time": "2026-12-17 22:01:44",
-    "raw_data": {
-      "code": "202612173958205328",
-      "image": [],
-      "pinglun_Num": 21,
-      "realSort": "1797516104005328",
-      "share": 10,
-      "showTime": "2026-12-17 22:01:44",
-      "stockList": [
-        "90.BK0655"
-      ],
-      "summary": "【美国上周申领失业救济人数降至历史低位 多州申领系统遭网络攻击】美国上周首次申领失业救济人数据报降至了历史低位，此前一连串网络攻击促使多个州关闭相关系统，导致部分失业民众申请和领取救济金受到影响。美国劳工部周四公布的数据显示，截至12月12日当周，首次申领失业救济人数减少1.4万人，降至18.1万，追平1960年代以来的最低水平。经济学家预期中值为19.5万。",
-      "title": "美国上周申领失业救济人数降至历史低位 多州申领系统遭网络攻击",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958205328.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK0655"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 21,
-    "share_count": 10,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "0569cbdd8362e785",
-    "code": "202612173958199967",
-    "title": "拉加德：欧洲央行已准备好推进数字欧元筹备工作",
-    "summary": "【拉加德：欧洲央行已准备好推进数字欧元筹备工作】据报道，欧洲央行行长拉加德表示，欧洲央行已准备好推进数字欧元筹备工作。",
-    "content": "【拉加德：欧洲央行已准备好推进数字欧元筹备工作】据报道，欧洲央行行长拉加德表示，欧洲央行已准备好推进数字欧元筹备工作。",
-    "full_content": "【拉加德：欧洲央行已准备好推进数字欧元筹备工作】据报道，欧洲央行行长拉加德表示，欧洲央行已准备好推进数字欧元筹备工作。",
-    "sort_time": "1797516053099967",
-    "showTime": "2026-12-17 22:00:53",
-    "time": "2026-12-17 22:00:53",
-    "publish_time": "2026-12-17 22:00:53",
-    "raw_data": {
-      "code": "202612173958199967",
-      "image": [],
-      "pinglun_Num": 3,
-      "realSort": "1797516053099967",
-      "share": 1,
-      "showTime": "2026-12-17 22:00:53",
-      "stockList": [],
-      "summary": "【拉加德：欧洲央行已准备好推进数字欧元筹备工作】据报道，欧洲央行行长拉加德表示，欧洲央行已准备好推进数字欧元筹备工作。",
-      "title": "拉加德：欧洲央行已准备好推进数字欧元筹备工作",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958199967.html",
-    "category": "宏观",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 3,
-    "share_count": 1,
-    "tags": {
-      "industries": [
-        {
-          "id": "I020101",
-          "name": "银行",
-          "level1": "金融业",
-          "level2": "货币金融服务",
-          "matched_keyword": "央行"
-        }
-      ],
-      "concepts": [
-        {
-          "id": "C402",
-          "name": "银行",
-          "matched_keyword": "央行"
-        }
-      ],
-      "industry_ids": [
-        "I020101"
-      ],
-      "concept_ids": [
-        "C402"
-      ]
-    }
-  },
-  {
-    "id": "af8cba630975d7e9",
-    "code": "202612173958200159",
-    "title": "江苏点夺技术股份有限公司IPO过会",
-    "summary": "【江苏点夺技术股份有限公司IPO过会】12月17日，深交所上市审核委员会召开2026年第67次上市审核委员会审议会议，审议结果显示，江苏点夺技术股份有限公司首发符合发行条件、上市条件和信息披露要求。",
-    "content": "【江苏点夺技术股份有限公司IPO过会】12月17日，深交所上市审核委员会召开2026年第67次上市审核委员会审议会议，审议结果显示，江苏点夺技术股份有限公司首发符合发行条件、上市条件和信息披露要求。",
-    "full_content": "【江苏点夺技术股份有限公司IPO过会】12月17日，深交所上市审核委员会召开2026年第67次上市审核委员会审议会议，审议结果显示，江苏点夺技术股份有限公司首发符合发行条件、上市条件和信息披露要求。",
-    "sort_time": "1797516028000159",
-    "showTime": "2026-12-17 22:00:28",
-    "time": "2026-12-17 22:00:28",
-    "publish_time": "2026-12-17 22:00:28",
-    "raw_data": {
-      "code": "202612173958200159",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797516028000159",
-      "share": 0,
-      "showTime": "2026-12-17 22:00:28",
-      "stockList": [
-        "90.BK0697"
-      ],
-      "summary": "【江苏点夺技术股份有限公司IPO过会】12月17日，深交所上市审核委员会召开2026年第67次上市审核委员会审议会议，审议结果显示，江苏点夺技术股份有限公司首发符合发行条件、上市条件和信息披露要求。",
-      "title": "江苏点夺技术股份有限公司IPO过会",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958200159.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK0697"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 0,
-    "share_count": 0,
-    "tags": {
-      "industries": [
-        {
-          "id": "I020202",
-          "name": "投资银行",
-          "level1": "金融业",
-          "level2": "资本市场服务",
-          "matched_keyword": "IPO"
-        }
-      ],
-      "concepts": [],
-      "industry_ids": [
-        "I020202"
-      ],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "5c47f7c2925a8951",
-    "code": "202612173958201852",
-    "title": "惠誉维持日本评级为A",
-    "summary": "【惠誉维持日本评级为A】惠誉维持日本评级为A，展望稳定。",
-    "content": "【惠誉维持日本评级为A】惠誉维持日本评级为A，展望稳定。",
-    "full_content": "【惠誉维持日本评级为A】惠誉维持日本评级为A，展望稳定。",
-    "sort_time": "1797515975001852",
-    "showTime": "2026-12-17 21:59:35",
-    "time": "2026-12-17 21:59:35",
-    "publish_time": "2026-12-17 21:59:35",
-    "raw_data": {
-      "code": "202612173958201852",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797515975001852",
-      "share": 0,
-      "showTime": "2026-12-17 21:59:35",
-      "stockList": [],
-      "summary": "【惠誉维持日本评级为A】惠誉维持日本评级为A，展望稳定。",
-      "title": "惠誉维持日本评级为A",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958201852.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 0,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "b67c52dc33ab9e7a",
-    "code": "202612173958200766",
-    "title": "宇信科技：三个募投项目建设期延期一年",
-    "summary": "【宇信科技：三个募投项目建设期延期一年】宇信科技(300674)12月17日公告，公司拟将募投项目建设期延期一年，即由2026年12月延期至2027年12月。",
-    "content": "【宇信科技：三个募投项目建设期延期一年】宇信科技(300674)12月17日公告，公司拟将募投项目建设期延期一年，即由2026年12月延期至2027年12月。",
-    "full_content": "【宇信科技：三个募投项目建设期延期一年】宇信科技(300674)12月17日公告，公司拟将募投项目建设期延期一年，即由2026年12月延期至2027年12月。",
-    "sort_time": "1797515876000766",
-    "showTime": "2026-12-17 21:57:56",
-    "time": "2026-12-17 21:57:56",
-    "publish_time": "2026-12-17 21:57:56",
-    "raw_data": {
-      "code": "202612173958200766",
-      "image": [],
-      "pinglun_Num": 1,
-      "realSort": "1797515876000766",
-      "share": 1,
-      "showTime": "2026-12-17 21:57:56",
-      "stockList": [
-        "0.300674",
-        "999.287010"
-      ],
-      "summary": "【宇信科技：三个募投项目建设期延期一年】宇信科技(300674)12月17日公告，公司拟将募投项目建设期延期一年，即由2026年12月延期至2027年12月。",
-      "title": "宇信科技：三个募投项目建设期延期一年",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958200766.html",
-    "category": "其他",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "0.300674",
-      "999.287010"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 1,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "9e471c7124685c93",
-    "code": "202612173958195889",
-    "title": "应对美国海上封锁 伊朗谋求开辟贸易新通道",
-    "summary": "【应对美国海上封锁 伊朗谋求开辟贸易新通道】伊朗总统佩泽希齐扬16日说，为应对美国的海上封锁，伊朗正在开辟新的贸易通道。",
-    "content": "【应对美国海上封锁 伊朗谋求开辟贸易新通道】伊朗总统佩泽希齐扬16日说，为应对美国的海上封锁，伊朗正在开辟新的贸易通道。",
-    "full_content": "【应对美国海上封锁 伊朗谋求开辟贸易新通道】伊朗总统佩泽希齐扬16日说，为应对美国的海上封锁，伊朗正在开辟新的贸易通道。",
-    "sort_time": "1797515763095889",
-    "showTime": "2026-12-17 21:56:03",
-    "time": "2026-12-17 21:56:03",
-    "publish_time": "2026-12-17 21:56:03",
-    "raw_data": {
-      "code": "202612173958195889",
-      "image": [],
-      "pinglun_Num": 14,
-      "realSort": "1797515763095889",
-      "share": 1,
-      "showTime": "2026-12-17 21:56:03",
-      "stockList": [],
-      "summary": "【应对美国海上封锁 伊朗谋求开辟贸易新通道】伊朗总统佩泽希齐扬16日说，为应对美国的海上封锁，伊朗正在开辟新的贸易通道。",
-      "title": "应对美国海上封锁 伊朗谋求开辟贸易新通道",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958195889.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 14,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "3c37d32a953b27e7",
-    "code": "202612173958192716",
-    "title": "美联储古尔斯比：美联储的职责与股市无关",
-    "summary": "美联储古尔斯比表示，美联储的职责与股市无关。",
-    "content": "美联储古尔斯比表示，美联储的职责与股市无关。",
-    "full_content": "美联储古尔斯比表示，美联储的职责与股市无关。",
-    "sort_time": "1797515463092716",
-    "showTime": "2026-12-17 21:51:03",
-    "time": "2026-12-17 21:51:03",
-    "publish_time": "2026-12-17 21:51:03",
-    "raw_data": {
-      "code": "202612173958192716",
-      "image": [],
-      "pinglun_Num": 27,
-      "realSort": "1797515463092716",
-      "share": 3,
-      "showTime": "2026-12-17 21:51:03",
-      "stockList": [],
-      "summary": "美联储古尔斯比表示，美联储的职责与股市无关。",
-      "title": "美联储古尔斯比：美联储的职责与股市无关",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958192716.html",
-    "category": "国际",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 27,
-    "share_count": 3,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "691a57278e5f3132",
-    "code": "202612173958189682",
-    "title": "俄方：采取一切措施保护加里宁格勒",
-    "summary": "【俄方：采取一切措施保护加里宁格勒】俄罗斯总统新闻秘书佩斯科夫17日表示，俄罗斯正采取一切措施保护加里宁格勒，此举是为应对地区周边敌对活动，而非制造紧张局势。",
-    "content": "【俄方：采取一切措施保护加里宁格勒】俄罗斯总统新闻秘书佩斯科夫17日表示，俄罗斯正采取一切措施保护加里宁格勒，此举是为应对地区周边敌对活动，而非制造紧张局势。",
-    "full_content": "【俄方：采取一切措施保护加里宁格勒】俄罗斯总统新闻秘书佩斯科夫17日表示，俄罗斯正采取一切措施保护加里宁格勒，此举是为应对地区周边敌对活动，而非制造紧张局势。",
-    "sort_time": "1797515205089682",
-    "showTime": "2026-12-17 21:46:45",
-    "time": "2026-12-17 21:46:45",
-    "publish_time": "2026-12-17 21:46:45",
-    "raw_data": {
-      "code": "202612173958189682",
-      "image": [],
-      "pinglun_Num": 3,
-      "realSort": "1797515205089682",
-      "share": 0,
-      "showTime": "2026-12-17 21:46:45",
-      "stockList": [],
-      "summary": "【俄方：采取一切措施保护加里宁格勒】俄罗斯总统新闻秘书佩斯科夫17日表示，俄罗斯正采取一切措施保护加里宁格勒，此举是为应对地区周边敌对活动，而非制造紧张局势。",
-      "title": "俄方：采取一切措施保护加里宁格勒",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958189682.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "neutral",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 3,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
-    }
-  },
-  {
-    "id": "f929783299592f2e",
-    "code": "202612173958190691",
-    "title": "美联储古尔斯比：AI带来的成本压力正在蔓延",
-    "summary": "【美联储古尔斯比：AI带来的成本压力正在蔓延】美联储古尔斯比表示，AI带来的成本压力正在蔓延。",
-    "content": "【美联储古尔斯比：AI带来的成本压力正在蔓延】美联储古尔斯比表示，AI带来的成本压力正在蔓延。",
-    "full_content": "【美联储古尔斯比：AI带来的成本压力正在蔓延】美联储古尔斯比表示，AI带来的成本压力正在蔓延。",
-    "sort_time": "1797515111090691",
-    "showTime": "2026-12-17 21:45:11",
-    "time": "2026-12-17 21:45:11",
-    "publish_time": "2026-12-17 21:45:11",
-    "raw_data": {
-      "code": "202612173958190691",
-      "image": [],
-      "pinglun_Num": 5,
-      "realSort": "1797515111090691",
-      "share": 0,
-      "showTime": "2026-12-17 21:45:11",
-      "stockList": [
-        "90.BK0800"
-      ],
-      "summary": "【美联储古尔斯比：AI带来的成本压力正在蔓延】美联储古尔斯比表示，AI带来的成本压力正在蔓延。",
-      "title": "美联储古尔斯比：AI带来的成本压力正在蔓延",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958190691.html",
-    "category": "国际",
-    "importance": 6,
-    "sentiment": "neutral",
-    "related_stocks": [
-      "90.BK0800"
-    ],
-    "has_stock_mention": true,
-    "comment_count": 5,
-    "share_count": 0,
-    "tags": {
-      "industries": [],
-      "concepts": [
-        {
-          "id": "C001",
-          "name": "人工智能",
-          "matched_keyword": "AI"
-        }
-      ],
-      "industry_ids": [],
-      "concept_ids": [
-        "C001"
-      ]
-    }
-  },
-  {
-    "id": "c07f27ef9f754bf6",
-    "code": "202612173958189183",
-    "title": "ICE阿拉比卡咖啡价格上涨近3%",
-    "summary": "【ICE阿拉比卡咖啡价格上涨近3%】ICE阿拉比卡咖啡价格上涨近3%，至每磅2.7950美元。",
-    "content": "【ICE阿拉比卡咖啡价格上涨近3%】ICE阿拉比卡咖啡价格上涨近3%，至每磅2.7950美元。",
-    "full_content": "【ICE阿拉比卡咖啡价格上涨近3%】ICE阿拉比卡咖啡价格上涨近3%，至每磅2.7950美元。",
-    "sort_time": "1797515038089183",
-    "showTime": "2026-12-17 21:43:58",
-    "time": "2026-12-17 21:43:58",
-    "publish_time": "2026-12-17 21:43:58",
-    "raw_data": {
-      "code": "202612173958189183",
-      "image": [],
-      "pinglun_Num": 0,
-      "realSort": "1797515038089183",
-      "share": 1,
-      "showTime": "2026-12-17 21:43:58",
-      "stockList": [],
-      "summary": "【ICE阿拉比卡咖啡价格上涨近3%】ICE阿拉比卡咖啡价格上涨近3%，至每磅2.7950美元。",
-      "title": "ICE阿拉比卡咖啡价格上涨近3%",
-      "titleColor": 0
-    },
-    "source": "东方财富快讯",
-    "url": "https://kuaixun.eastmoney.com/news/202612173958189183.html",
-    "category": "其他",
-    "importance": 5,
-    "sentiment": "bullish",
-    "related_stocks": [],
-    "has_stock_mention": false,
-    "comment_count": 0,
-    "share_count": 1,
-    "tags": {
-      "industries": [],
-      "concepts": [],
-      "industry_ids": [],
-      "concept_ids": []
     }
   }
 ]
